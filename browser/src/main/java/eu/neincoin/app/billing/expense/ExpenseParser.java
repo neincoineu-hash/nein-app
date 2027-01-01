@@ -68,6 +68,8 @@ public final class ExpenseParser {
     private static final Pattern[] TOTAL_LABELS = {
             Pattern.compile("\\bcelkova\\s+(?:suma|ciastka)\\s+na\\s+uhradu\\b"),
             Pattern.compile("\\bcelkova\\s+fakturovana\\s+suma\\b"),
+            Pattern.compile("\\bcelkova\\s+(?:suma|ciastka)(?:\\s+faktury)?\\b"),
+            Pattern.compile("\\bsuma\\s+faktury\\b"),
             Pattern.compile("\\bsuma\\s+na\\s+uhradu\\b"),
             Pattern.compile("\\bcelkom\\s+s\\s+dph\\b"),
             Pattern.compile("\\bk\\s+uhrade\\b"),
@@ -178,7 +180,7 @@ public final class ExpenseParser {
                 .replaceFirst("[\\s,;|]+$", "");
         Matcher suffix = BUSINESS_SUFFIX.matcher(candidate);
         if (suffix.find()) candidate = candidate.substring(0, suffix.end()).trim();
-        return candidate;
+        return candidate.replaceFirst("^[0oO]2(?=\\s|$)", "O2");
     }
 
     private static boolean validSupplier(String candidate) {

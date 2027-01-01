@@ -1,6 +1,6 @@
 # N€IN pre Android
 
-Aktuálna natívna aplikácia N€IN, verzia **3.9.1** (`versionCode 54`). Zdroj je v Jave a používa Android Views. Gradle obsahuje jediný aplikačný modul: `:browser`.
+Aktuálna natívna aplikácia N€IN, verzia **3.9.2** (`versionCode 55`). Zdroj je v Jave a používa Android Views. Gradle obsahuje jediný aplikačný modul: `:browser`.
 
 ## Funkcie
 

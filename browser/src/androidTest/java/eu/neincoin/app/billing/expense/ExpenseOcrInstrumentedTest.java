@@ -31,6 +31,7 @@ public final class ExpenseOcrInstrumentedTest {
         File folder = new File(BillingFiles.root(context), "expenses");
         if (!folder.isDirectory() && !folder.mkdirs()) throw new AssertionError("Expense folder unavailable");
         File image = new File(folder, id + ".png");
+        File o2Image = new File(folder, id + "-o2.png");
         File textPdf = new File(folder, id + "-text.pdf");
         File scannedPdf = new File(folder, id + "-scan.pdf");
         try {
@@ -45,6 +46,17 @@ public final class ExpenseOcrInstrumentedTest {
                     "Bundled offline OCR did not read the synthetic receipt: " + recognized);
             ExpenseSuggestion suggestion = ExpenseParser.parse(recognized);
             check(suggestion.amount != null && suggestion.amount == 123.45, "OCR amount was not parsed");
+
+            writeO2Receipt(o2Image);
+            File o2Encrypted = new File(folder, id + "-o2-encrypted.png");
+            try (InputStream input = new FileInputStream(o2Image)) {
+                BillingFiles.writeEncrypted(context, input, o2Encrypted);
+            }
+            String o2Text = ExpenseTextReader.read(context, BillingFiles.relative(context, o2Encrypted));
+            ExpenseSuggestion o2 = ExpenseParser.parse(o2Text);
+            check(o2.supplier.startsWith("O2") && o2.amount != null && o2.amount == 475.26,
+                    "Offline O2 OCR returned the wrong supplier or amount: " + o2Text);
+
             check(ExpenseTextReader.usableText("Valid invoice text with enough letters"),
                     "Valid PDF text was rejected");
             check(!ExpenseTextReader.usableText("Corrupted \ufffd\ufffd\ufffd text"),
@@ -69,10 +81,11 @@ public final class ExpenseOcrInstrumentedTest {
                     "Scanned PDF did not use page OCR");
         } finally {
             image.delete();
+            o2Image.delete();
             textPdf.delete();
             scannedPdf.delete();
-            File encrypted = new File(folder, id + "-encrypted.png");
-            encrypted.delete();
+            new File(folder, id + "-encrypted.png").delete();
+            new File(folder, id + "-o2-encrypted.png").delete();
             BillingFiles.cleanupPlaintextCache(context);
         }
     }
@@ -87,6 +100,25 @@ public final class ExpenseOcrInstrumentedTest {
             paint.setTextSize(58);
             canvas.drawText("NEIN DEMO s.r.o.", 60, 130, paint);
             canvas.drawText("Total 123.45 EUR", 60, 340, paint);
+            try (FileOutputStream output = new FileOutputStream(file)) {
+                bitmap.compress(Bitmap.CompressFormat.PNG, 100, output);
+            }
+        } finally {
+            bitmap.recycle();
+        }
+    }
+
+    private static void writeO2Receipt(File file) throws Exception {
+        Bitmap bitmap = Bitmap.createBitmap(1400, 600, Bitmap.Config.ARGB_8888);
+        try {
+            bitmap.eraseColor(Color.WHITE);
+            Canvas canvas = new Canvas(bitmap);
+            Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
+            paint.setColor(Color.BLACK);
+            paint.setTextSize(52);
+            canvas.drawText("O2 Slovakia, s.r.o.", 60, 120, paint);
+            canvas.drawText("Celkova suma 475,26 EUR", 60, 300, paint);
+            canvas.drawText("Zaklad DPH 396,05 EUR", 60, 450, paint);
             try (FileOutputStream output = new FileOutputStream(file)) {
                 bitmap.compress(Bitmap.CompressFormat.PNG, 100, output);
             }

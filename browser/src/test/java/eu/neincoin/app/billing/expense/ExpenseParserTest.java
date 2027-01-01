@@ -211,6 +211,31 @@ public final class ExpenseParserTest {
         }
     }
 
+    @Test public void parsesO2InvoiceTotalsWithoutConfusingThemWithVatBase() {
+        ExpenseSuggestion invoice = ExpenseParser.parse("O2 Slovakia, s.r.o.\n"
+                + "Dodávateľ: O2 Slovakia, s.r.o.\n"
+                + "Celková suma faktúry 475,26 EUR\n"
+                + "Základ DPH 396,05 EUR\nDPH 79,21 EUR");
+        assertEquals("O2 Slovakia, s.r.o.", invoice.supplier);
+        assertAmount(475.26, invoice);
+
+        ExpenseSuggestion total = ExpenseParser.parse("O2 s.r.o.\nCelková suma 475,26 EUR\n"
+                + "Základ DPH 396,05 EUR");
+        assertAmount(475.26, total);
+
+        ExpenseSuggestion followingLine = ExpenseParser.parse("O2 s.r.o.\nCelková čiastka\n475,26 EUR");
+        assertAmount(475.26, followingLine);
+
+        ExpenseSuggestion invoiceLabel = ExpenseParser.parse("O2 s.r.o.\nSuma faktúry 475,26 EUR");
+        assertAmount(475.26, invoiceLabel);
+    }
+
+    @Test public void normalizesOcrZeroInO2Supplier() {
+        ExpenseSuggestion result = ExpenseParser.parse("02 Slovakia, s.r.o.\nCelková suma 475,26 EUR");
+        assertEquals("O2 Slovakia, s.r.o.", result.supplier);
+        assertAmount(475.26, result);
+    }
+
     private static void assertDefaults(ExpenseSuggestion result) {
         assertNotNull(result);
         assertEquals("", result.supplier);
