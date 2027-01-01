@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "present/episode-01/",
+  "episodeTitles": {
+    "sk": "1. diel · Hotovosť je legálna",
+    "en": "Episode 1 · Cash Is Legal",
+    "de": "1. Teil · Bargeld ist legal",
+    "ru": "1-я серия · Наличные разрешены законом"
+  },
+  "documents": [
+    {
+      "url": "https://www.ecb.europa.eu/press/use-of-cash/html/ecb.uccea202608.en.html",
+      "panels": [
+        11,
+        12,
+        13
+      ],
+      "titles": {
+        "sk": "ECB: Používanie hotovosti podnikmi, 2026",
+        "en": "ECB: Use of cash by companies, 2026",
+        "de": "EZB: Verwendung von Bargeld durch Unternehmen, 2026",
+        "ru": "ЕЦБ: использование наличных компаниями, 2026"
+      },
+      "descriptions": {
+        "sk": "Prieskum uvádza opatrenia 25 % podnikov na podporu digitálnych platieb alebo obmedzenie hotovosti, z nich 37 % znížilo počet hotovostných pokladní; 52 % podnikov so samoobsluhou uviedlo aspoň niektoré pokladne s hotovosťou. Zároveň 92 % podnikov s fyzickým predajom hotovosť prijíma.",
+        "en": "The survey reports digital-payment or cash-restriction measures at 25% of companies, with 37% of those reducing cash-accepting tills; 52% of companies with self-checkouts said at least some accepted cash. It also reports 92% of companies with physical sales accepting cash.",
+        "de": "Die Erhebung nennt Maßnahmen für digitale Zahlungen oder gegen Bargeld bei 25 % der Unternehmen; 37 % davon reduzierten Bargeldkassen. 52 % der Unternehmen mit Selbstbedienungskassen akzeptierten an zumindest einigen Bargeld. Zugleich akzeptierten 92 % der Unternehmen mit physischem Verkauf Bargeld.",
+        "ru": "Опрос показывает меры в поддержку цифровых платежей или ограничения наличных у 25% компаний; 37% из них сократили число касс с наличными. У 52% компаний с самообслуживанием хотя бы некоторые кассы принимали наличные. При этом 92% компаний с физическими продажами принимали наличные."
+      }
+    },
+    {
+      "url": "https://www.tatrabanka.sk/sk/o-banke/dolezite-dokumenty/cennik-sluzieb/platobny-styk/",
+      "panels": [
+        5,
+        6
+      ],
+      "titles": {
+        "sk": "Tatra banka: cenník platobných služieb",
+        "en": "Tatra banka: payment services price list",
+        "de": "Tatra banka: Preisverzeichnis für Zahlungsdienste",
+        "ru": "Tatra banka: тарифы на платёжные услуги"
+      },
+      "descriptions": {
+        "sk": "Cenník uvádza 10 € za hotovostný výber na pobočke, 6 € za vklad na vlastný účet, 10 € za vklad treťou osobou a 0,24 € za elektronickú platbu mimo balíka. Cenník sám nedokazuje plán zrušiť hotovosť.",
+        "en": "The price list shows €10 for a branch cash withdrawal, €6 for a deposit to one's own account, €10 for a third-party deposit and €0.24 for an electronic payment outside a package. The price list alone does not prove a plan to abolish cash.",
+        "de": "Das Preisverzeichnis nennt 10 € für eine Barabhebung in der Filiale, 6 € für eine Einzahlung aufs eigene Konto, 10 € für eine Dritteinzahlung und 0,24 € für eine elektronische Zahlung außerhalb eines Pakets. Es allein beweist keinen Plan zur Bargeldabschaffung.",
+        "ru": "Тарифы указывают €10 за снятие наличных в отделении, €6 за внесение на собственный счёт, €10 за внесение третьим лицом и €0.24 за электронный платёж вне пакета. Сами тарифы не доказывают план отмены наличных."
+      }
+    },
+    {
+      "url": "https://www.deutsche-bank.de/content/dam/deutschebank/de/shared/pdf/kontakt-und-service/preis-und-leistungsverzeichnis-der-deutsche-bank-ag.pdf",
+      "panels": [
+        7
+      ],
+      "titles": {
+        "sk": "Deutsche Bank: cenník a prehľad služieb",
+        "en": "Deutsche Bank: price and service schedule",
+        "de": "Deutsche Bank: Preis- und Leistungsverzeichnis",
+        "ru": "Deutsche Bank: прейскурант и перечень услуг"
+      },
+      "descriptions": {
+        "sk": "Cenník uvádza 2,50 € za vklad alebo výber hotovosti na prepážke, s výnimkami podľa modelu účtu.",
+        "en": "The schedule lists €2.50 for a cash deposit or withdrawal at the counter, with exceptions depending on the account model.",
+        "de": "Das Verzeichnis nennt 2,50 € für eine Bareinzahlung oder -auszahlung am Schalter, je nach Kontomodell mit Ausnahmen.",
+        "ru": "Прейскурант указывает €2.50 за внесение или снятие наличных на кассе, с исключениями в зависимости от модели счёта."
+      }
+    },
+    {
+      "url": "https://trasparenza.unicredit.it/pdfprod/CC140_CONTO+CORRENTE+GENIUS+.pdf",
+      "panels": [
+        7
+      ],
+      "titles": {
+        "sk": "UniCredit: informačný list účtu Genius z 11. novembra 2026",
+        "en": "UniCredit: Genius account information sheet, 11 November 2026",
+        "de": "UniCredit: Informationsblatt zum Genius-Konto, 11. November 2026",
+        "ru": "UniCredit: информационный лист счёта Genius от 11 ноября 2026 года"
+      },
+      "descriptions": {
+        "sk": "Podmienky účtu Genius uvádzajú 2 € za výber z vlastných bankomatov, 8,25 € z bankomatu inej talianskej banky a 7,25 € z bankomatu inej banky v zahraničí.",
+        "en": "The Genius account terms list €2 for withdrawing from its own ATMs, €8.25 at another Italian bank's ATM and €7.25 at another bank's ATM abroad.",
+        "de": "Die Genius-Kontobedingungen nennen 2 € für Abhebungen an eigenen Bankomaten, 8,25 € an Bankomaten anderer italienischer Banken und 7,25 € an Fremdbankomaten im Ausland.",
+        "ru": "Условия счёта Genius указывают €2 за снятие в собственных банкоматах, €8.25 в банкомате другого итальянского банка и €7.25 в банкомате другого банка за рубежом."
+      }
+    },
+    {
+      "url": "https://wcm.bancosantander.es/fwm/do-o-8-2-0-precios_estandar.pdf",
+      "panels": [
+        8
+      ],
+      "titles": {
+        "sk": "Banco Santander: štandardné ceny a poplatky",
+        "en": "Banco Santander: standard prices and fees",
+        "de": "Banco Santander: Standardpreise und Gebühren",
+        "ru": "Banco Santander: стандартные цены и комиссии"
+      },
+      "descriptions": {
+        "sk": "Cenník uvádza 4,50 € za hotovostný vklad na prepážke na účet, ktorého vkladateľ nie je vlastníkom.",
+        "en": "The price list shows €4.50 for a counter cash deposit into an account the depositor does not own.",
+        "de": "Das Preisverzeichnis nennt 4,50 € für eine Bareinzahlung am Schalter auf ein Konto, dessen Inhaber der Einzahler nicht ist.",
+        "ru": "Прейскурант указывает €4.50 за внесение наличных на кассе на счёт, владельцем которого вноситель не является."
+      }
+    },
+    {
+      "url": "https://static.sg.fr/bigfiles/pri/sg-bt-2026.pdf",
+      "panels": [
+        9
+      ],
+      "titles": {
+        "sk": "Société Générale: tarify pre súkromných klientov od 1. apríla 2026",
+        "en": "Société Générale: personal banking tariffs from 1 April 2026",
+        "de": "Société Générale: Privatkundentarife ab 1. April 2026",
+        "ru": "Société Générale: тарифы для частных клиентов с 1 апреля 2026 года"
+      },
+      "descriptions": {
+        "sk": "Cenník uvádza vklady aj výbery hotovosti na pobočkách bez poplatku; slúži ako protipríklad voči tvrdeniu, že poplatok je technologicky nevyhnutný.",
+        "en": "The tariff lists both cash deposits and withdrawals at branches as free, a counterexample to claims that such fees are technologically necessary.",
+        "de": "Der Tarif führt Bareinzahlungen und -auszahlungen in Filialen als kostenlos und ist ein Gegenbeispiel zur Behauptung, solche Gebühren seien technisch notwendig.",
+        "ru": "Тариф указывает бесплатные внесение и снятие наличных в отделениях — контрпример утверждению, что такие комиссии технологически необходимы."
+      }
+    },
+    {
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2026.en.html",
+      "panels": [
+        3,
+        18
+      ],
+      "titles": {
+        "sk": "ECB: Štúdia platobných postojov spotrebiteľov, 2026",
+        "en": "ECB: Study on payment attitudes of consumers, 2026",
+        "de": "EZB: Studie zu Zahlungseinstellungen der Verbraucher, 2026",
+        "ru": "ЕЦБ: исследование платёжных предпочтений потребителей, 2026"
+      },
+      "descriptions": {
+        "sk": "Štúdia uvádza 85 % ľudí s jednoduchým prístupom k bankomatu alebo pobočke, 19 % ťažkostí pri pokuse o výber a 62 % spotrebiteľov, ktorí považujú hotovostnú možnosť za dôležitú.",
+        "en": "The study reports 85% finding an ATM or branch easy to reach, 19% of those trying to withdraw encountering difficulties, and 62% considering cash an important payment option.",
+        "de": "Die Studie nennt 85 % mit einfachem Zugang zu Bankomat oder Filiale, 19 % mit Schwierigkeiten beim Abheben und 62 %, die Bargeld als Zahlungsoption für wichtig halten.",
+        "ru": "Исследование показывает, что 85% легко добираются до банкомата или отделения, 19% пытавшихся снять деньги столкнулись с трудностями, а 62% считают важной возможность платить наличными."
+      }
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/blog/date/2025/html/ecb.blog20250804~9d3993abe0.en.html",
+      "panels": [
+        3
+      ],
+      "titles": {
+        "sk": "ECB: Prečo hotovosť ostáva nepostrádateľná, 4. augusta 2025",
+        "en": "ECB: Why cash remains indispensable, 4 August 2025",
+        "de": "EZB: Warum Bargeld unverzichtbar bleibt, 4. August 2025",
+        "ru": "ЕЦБ: почему наличные остаются незаменимыми, 4 августа 2025 года"
+      },
+      "descriptions": {
+        "sk": "ECB oddelene uznáva klesajúci počet bankomatov.",
+        "en": "The ECB separately acknowledges the shrinking number of ATMs.",
+        "de": "Die EZB räumt separat die sinkende Zahl von Bankomaten ein.",
+        "ru": "ЕЦБ отдельно признаёт сокращение числа банкоматов."
+      }
+    },
+    {
+      "url": "https://www.slsp.sk/sk/george-help/george/vase-produkty/osobne-ucty/ako-si-s-georgeom-vyberiem-hotovost-z-bankomatu",
+      "panels": [
+        4
+      ],
+      "titles": {
+        "sk": "Slovenská sporiteľňa: limity bezkartových mobilných výberov",
+        "en": "Slovenská sporiteľňa: cardless mobile ATM withdrawal limits",
+        "de": "Slovenská sporiteľňa: Limits für kartenlose mobile Abhebungen",
+        "ru": "Slovenská sporiteľňa: лимиты бескарточного снятия через мобильное приложение"
+      },
+      "descriptions": {
+        "sk": "Banka uvádza denný limit 500 € a mesačný limit 3 000 € pre bezkartové mobilné výbery.",
+        "en": "The bank lists a daily limit of €500 and a monthly limit of €3,000 for cardless mobile withdrawals.",
+        "de": "Die Bank nennt für kartenlose mobile Abhebungen ein Tageslimit von 500 € und ein Monatslimit von 3.000 €.",
+        "ru": "Банк указывает дневной лимит €500 и месячный лимит €3,000 для бескарточных снятий через мобильное приложение."
+      }
+    },
+    {
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/2025/385/20270101.print.html",
+      "panels": [
+        15,
+        16
+      ],
+      "titles": {
+        "sk": "Slov-Lex: zákon 385/2025, § 71 ods. 5 a § 85o",
+        "en": "Slov-Lex: Act 385/2025, Section 71(5) and Section 85o",
+        "de": "Slov-Lex: Gesetz 385/2025, § 71 Abs. 5 und § 85o",
+        "ru": "Slov-Lex: закон 385/2025, § 71(5) и § 85o"
+      },
+      "descriptions": {
+        "sk": "Od 1. januára 2027 nemusí živnostník neregistrovaný pre DPH vystavovať e-faktúru; zdaniteľná osoba však musí vedieť prijať požadovanú e-faktúru cez certifikovanú doručovaciu službu.",
+        "en": "From 1 January 2027, a sole trader not registered for VAT need not issue e-invoices; a taxable person must nevertheless be able to receive a required e-invoice through a certified delivery service.",
+        "de": "Ab 1. Jänner 2027 muss ein nicht mehrwertsteuerregistrierter Einzelunternehmer keine E-Rechnung ausstellen; ein Steuerpflichtiger muss eine erforderliche E-Rechnung jedoch über einen zertifizierten Zustelldienst empfangen können.",
+        "ru": "С 1 января 2027 года индивидуальный предприниматель, не зарегистрированный плательщиком НДС, не обязан выставлять электронные счета; налогооблагаемое лицо должно уметь получать требуемый электронный счёт через сертифицированную службу доставки."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Otec, dcéra, bankový úradník, predavačka a ich dialógy sú fiktívnou dramatizáciou. Zdokumentované poplatky, limity a výsledky prieskumov slúžia ako varovanie týkajúce sa praktického prístupu k hotovosti. Príbeh netvrdí, že samotné cenníky dokazujú tajný plán zrušiť hotovosť."
+    ],
+    "en": [
+      "The father, daughter, bank clerk, shop assistant and their dialogue are fictional dramatizations. Documented fees, limits and survey results are presented as a warning about practical access to cash. The story does not claim that price lists alone prove a secret plan to abolish cash."
+    ],
+    "de": [
+      "Der Vater, die Tochter, der Bankangestellte, die Verkäuferin und ihre Dialoge sind fiktive dramatisierte Darstellungen. Dokumentierte Gebühren, Limits und Umfrageergebnisse werden als Warnung in Bezug auf den praktischen Zugang zu Bargeld präsentiert. Die Geschichte behauptet nicht, dass Preisverzeichnisse allein einen geheimen Plan zur Abschaffung des Bargelds beweisen."
+    ],
+    "ru": [
+      "Отец, дочь, банковский служащий, продавщица и их диалоги — вымышленная драматизация. Документально подтверждённые комиссии, лимиты и результаты опросов представлены как предупреждение о практической доступности наличных. Сюжет не утверждает, что одни лишь прейскуранты доказывают существование тайного плана по отмене наличных."
+    ]
+  },
+  "article": {
+    "url": "https://neincoin.eu/news/",
+    "titles": {
+      "sk": "Hotovosť je legálna. Za jej výber teraz, prosím, zaplaťte 10 €.",
+      "en": "Cash is legal. Please pay €10 to withdraw it now.",
+      "de": "Bargeld ist legal. Bitte zahlen Sie jetzt 10 €, um es abzuheben.",
+      "ru": "Наличные законны. Теперь, пожалуйста, заплатите 10 € за их снятие."
+    },
+    "descriptions": {
+      "sk": "Epizóda zhrnuje a dramatizuje publikovaný článok N€IN a jeho zdokumentované zdroje.",
+      "en": "The episode summarizes and dramatizes the published N€IN article and its documented sources.",
+      "de": "Die Episode fasst den veröffentlichten N€IN-Artikel und seine dokumentierten Quellen zusammen und dramatisiert sie.",
+      "ru": "Эпизод кратко излагает и драматизирует опубликованную статью N€IN и её документированные источники."
+    }
+  }
+}

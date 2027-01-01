@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "episode-05/",
+  "episodeTitles": {
+    "sk": "5. diel · Rusko, 2022",
+    "en": "Episode 5 · Russia, 2022",
+    "de": "5. Teil · Russland, 2022",
+    "ru": "5-я серия · Россия, 2022"
+  },
+  "documents": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/dec/2022/335/oj/eng",
+      "panels": [
+        4,
+        6
+      ],
+      "titles": {
+        "sk": "Rozhodnutie Rady EÚ (CFSP) 2022/335 o rezervách ruskej centrálnej banky",
+        "en": "Council Decision (CFSP) 2022/335 on Russian Central Bank reserves",
+        "de": "Beschluss (GASP) 2022/335 des Rates zu Reserven der russischen Zentralbank",
+        "ru": "Решение Совета ЕС (CFSP) 2022/335 о резервах Центрального банка России"
+      },
+      "descriptions": {
+        "sk": "Rozhodnutie zakazuje transakcie súvisiace so správou rezerv a aktív ruskej centrálnej banky vrátane transakcií s osobami konajúcimi v jej mene. Ide o imobilizáciu, nie dôkaz konfiškácie.",
+        "en": "The decision prohibits transactions related to management of Central Bank of Russia reserves and assets, including transactions with persons acting on its behalf. This is immobilisation, not evidence of confiscation.",
+        "de": "Der Beschluss verbietet Transaktionen im Zusammenhang mit der Verwaltung von Reserven und Vermögenswerten der russischen Zentralbank, einschließlich Geschäften mit Stellvertretern. Dies ist eine Immobilisierung, kein Beleg einer Konfiszierung.",
+        "ru": "Решение запрещает операции, связанные с управлением резервами и активами Центрального банка России, включая операции с лицами, действующими от его имени. Это иммобилизация, а не доказательство конфискации."
+      }
+    },
+    {
+      "url": "https://home.treasury.gov/news/press-releases/jy0612",
+      "panels": [
+        4,
+        7,
+        11
+      ],
+      "titles": {
+        "sk": "Ministerstvo financií USA: zákaz transakcií s ruskou centrálnou bankou",
+        "en": "U.S. Treasury: prohibition of transactions with the Central Bank of Russia",
+        "de": "US-Finanzministerium: Verbot von Transaktionen mit der russischen Zentralbank",
+        "ru": "Минфин США: запрет операций с Центральным банком России"
+      },
+      "descriptions": {
+        "sk": "OFAC zakázal americkým osobám transakcie s ruskou centrálnou bankou, Národným fondom blahobytu a ministerstvom financií. Opatrenie imobilizovalo aktíva centrálnej banky v USA alebo u amerických osôb; imobilizované neznamená skonfiškované.",
+        "en": "OFAC prohibited U.S. persons from transactions involving the Central Bank, National Wealth Fund and Ministry of Finance. It immobilized Central Bank assets held in the United States or by U.S. persons; immobilized does not mean confiscated.",
+        "de": "Die OFAC untersagte US-Personen Transaktionen mit der Zentralbank, dem Nationalen Wohlstandsfonds und dem Finanzministerium. Zentralbankvermögen in den USA oder bei US-Personen wurde immobilisiert; immobilisiert bedeutet nicht konfisziert.",
+        "ru": "OFAC запретила американским лицам операции с Центральным банком, Фондом национального благосостояния и Минфином. Активы Центрального банка в США или у американских лиц были иммобилизованы; иммобилизация не означает конфискацию."
+      }
+    },
+    {
+      "url": "https://www.canada.ca/en/department-finance/news/2022/02/canada-and-g7-partners-prohibit-russian-central-bank-transactions.html",
+      "panels": [
+        4,
+        8
+      ],
+      "titles": {
+        "sk": "Kanada a partneri G7 zakazujú transakcie s ruskou centrálnou bankou",
+        "en": "Canada and G7 partners prohibit Russian Central Bank transactions",
+        "de": "Kanada und G7-Partner verbieten Transaktionen mit der russischen Zentralbank",
+        "ru": "Канада и партнёры G7 запрещают операции с Центральным банком России"
+      },
+      "descriptions": {
+        "sk": "Kanada zakázala svojim finančným inštitúciám akékoľvek transakcie s ruskou centrálnou bankou a opísala koordinovanú reakciu spojencov.",
+        "en": "Canada prohibited its financial institutions from engaging in any transaction with the Russian Central Bank and described the coordinated allied response.",
+        "de": "Kanada untersagte seinen Finanzinstituten sämtliche Transaktionen mit der russischen Zentralbank und beschrieb die koordinierte Reaktion der Verbündeten.",
+        "ru": "Канада запретила своим финансовым учреждениям любые операции с Центральным банком России и описала скоординированный ответ союзников."
+      }
+    },
+    {
+      "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/",
+      "panels": [
+        10,
+        11,
+        12
+      ],
+      "titles": {
+        "sk": "Rada EÚ: imobilizované ruské aktíva",
+        "en": "Council of the EU: immobilised Russian assets",
+        "de": "Rat der EU: immobilisierte russische Vermögenswerte",
+        "ru": "Совет ЕС: иммобилизованные российские активы"
+      },
+      "descriptions": {
+        "sk": "Rada uvádza približne 210 miliárd EUR aktív ruskej centrálnej banky imobilizovaných v EÚ. Suma sa týka iba EÚ a imobilizácia hlavnej sumy sa odlišuje od konfiškácie.",
+        "en": "The Council reports approximately EUR 210 billion of Central Bank assets immobilised in the EU. The figure is EU-only, and immobilisation of principal is distinct from confiscation.",
+        "de": "Der Rat nennt etwa 210 Milliarden Euro an in der EU immobilisierten Zentralbankvermögenswerten. Die Summe betrifft nur die EU; Immobilisierung des Kapitals ist von Konfiszierung zu unterscheiden.",
+        "ru": "Совет сообщает примерно о 210 миллиардах евро активов Центрального банка, иммобилизованных в ЕС. Сумма относится только к ЕС; иммобилизация основного актива отличается от конфискации."
+      }
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/other-publications/ire/html/ecb.ire202206~6f3ddeab26.en.html",
+      "panels": [
+        2
+      ],
+      "titles": {
+        "sk": "ECB: Medzinárodná úloha eura, jún 2022",
+        "en": "ECB: The international role of the euro, June 2022",
+        "de": "EZB: Die internationale Rolle des Euro, Juni 2022",
+        "ru": "ЕЦБ: Международная роль евро, июнь 2022 года"
+      },
+      "descriptions": {
+        "sk": "ECB zaznamenala ruské oficiálne devízové rezervy približne 630 miliárd USD pred obmedzeniami. Ide o celkový objem rezerv, nie imobilizovanú sumu.",
+        "en": "The ECB records Russia's official foreign reserve holdings of approximately USD 630 billion before the restrictions. This is the total stock of reserves, not the amount immobilised.",
+        "de": "Die EZB nennt russische offizielle Devisenreserven von etwa 630 Milliarden US-Dollar vor den Beschränkungen. Dies ist der gesamte Reservebestand, nicht der immobilisierte Betrag.",
+        "ru": "ЕЦБ указывает официальные валютные резервы России примерно в 630 миллиардов долларов до ограничений. Это общий объём резервов, а не иммобилизованная сумма."
+      }
+    },
+    {
+      "url": "https://home.treasury.gov/news/press-releases/jy1298",
+      "panels": [
+        10
+      ],
+      "titles": {
+        "sk": "Ministerstvo financií USA: globálny odhad imobilizovaných aktív ruskej centrálnej banky",
+        "en": "U.S. Treasury: global estimate of immobilised Russian Central Bank assets",
+        "de": "US-Finanzministerium: globale Schätzung immobilisierter Vermögenswerte der russischen Zentralbank",
+        "ru": "Минфин США: глобальная оценка иммобилизованных активов Центрального банка России"
+      },
+      "descriptions": {
+        "sk": "Ministerstvo uvádza viac než 300 miliárd USD aktív ruskej centrálnej banky imobilizovaných koordinovanými partnermi. Je to globálny odhad, nie celkové rezervy 630 miliárd USD ani suma 210 miliárd EUR iba za EÚ.",
+        "en": "The Treasury reports more than USD 300 billion of Central Bank assets immobilised by coordinated partners. This global estimate is distinct from the USD 630 billion total and the EUR 210 billion EU-only figure.",
+        "de": "Das Finanzministerium nennt mehr als 300 Milliarden US-Dollar an von koordinierten Partnern immobilisierten Zentralbankvermögenswerten. Diese globale Schätzung unterscheidet sich von den 630 Milliarden US-Dollar Gesamtreserven und den 210 Milliarden Euro nur in der EU.",
+        "ru": "Минфин сообщает более чем о 300 миллиардах долларов активов Центрального банка, иммобилизованных скоординированными партнёрами. Эта глобальная оценка отличается от общего объёма 630 миллиардов долларов и 210 миллиардов евро только в ЕС."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Súčasný otec s dcérou a ich dialógy tvoria opakujúci sa vymyslený rámcový prvok. Ruská historická časť neobsahuje žiadne vymyslené súkromné osoby, bankárov, osobné účty ani osobné dialógy. Historické scény sú ilustračnými rekonštrukciami dokumentovaných verejných udalostí a rozhodnutí inštitúcií. Historický text zhrňa dokumenty a nie je prezentovaný ako doslovná reč. Príbeh výslovne odlišuje zablokované rezervy centrálnej banky od všetkých aktív Ruskej federácie a od účtov všetkých ruských občanov. Nezaoberá sa príčinami medzinárodného konfliktu ani nehodnotí legitímnosť, oprávnenosť alebo správnosť sankcií; jeho predmetom je výlučne to, ako úschova a jurisdikcia môžu ovplyvniť prístup k štátnym rezervám. Rozlišuje medzi zablokovaním a konfiškáciou a oddeľuje tri sumy: približne 630 miliárd USD v celkových rezervách, približne 300 miliárd USD zablokovaných celosvetovo a približne 210 miliárd EUR zablokovaných konkrétne v EÚ."
+    ],
+    "en": [
+      "The modern father and daughter and their dialogue are the recurring fictional framing device. The historical Russian sequence contains no invented private individual, banker, personal account or personal dialogue. Historical scenes are illustrative reconstructions of documented public events and institutional decisions. Historical narration summarizes documents and is not presented as verbatim speech. The story explicitly distinguishes immobilised Central Bank reserves from all assets of the Russian Federation and from the accounts of all Russian citizens. It does not examine the causes of the international conflict or assess the legitimacy, justification or correctness of the sanctions; its subject is solely how custody and jurisdiction can affect access to state reserves. It distinguishes immobilisation from confiscation and keeps three figures separate: approximately USD 630 billion in total reserves, approximately USD 300 billion immobilised globally, and approximately EUR 210 billion immobilised specifically in the EU."
+    ],
+    "de": [
+      "Vater und Tochter in der Gegenwart sowie ihre Dialoge bilden das wiederkehrende fiktive Rahmenelement. Die russische historische Sequenz enthält keine erfundene Privatperson, keinen erfundenen Banker, kein erfundenes persönliches Konto und keinen erfundenen privaten Dialog. Die historischen Szenen sind illustrative Rekonstruktionen dokumentierter öffentlicher Ereignisse und institutioneller Entscheidungen. Die historische Erzählung fasst Dokumente zusammen und wird nicht als wörtliche Rede dargestellt. Die Geschichte unterscheidet ausdrücklich zwischen immobilisierten Reserven der Zentralbank und sämtlichen Vermögenswerten der Russischen Föderation sowie den Konten aller russischen Bürger. Sie untersucht nicht die Ursachen des internationalen Konflikts und bewertet nicht die Legitimität, Rechtfertigung oder Richtigkeit der Sanktionen; ihr einziges Thema ist, wie sich Verwahrung und Rechtszuständigkeit auf den Zugang zu staatlichen Reserven auswirken können. Sie unterscheidet Immobilisierung von Konfiszierung und hält drei Zahlen auseinander: etwa 630 Milliarden US-Dollar an Gesamtreserven, etwa 300 Milliarden US-Dollar, die weltweit immobilisiert sind, und etwa 210 Milliarden Euro, die speziell in der EU immobilisiert sind."
+    ],
+    "ru": [
+      "Современная сюжетная линия с отцом и дочерью и их диалогами — повторяющийся вымышленный обрамляющий приём. В российской исторической части нет вымышленных частных лиц, банкиров, личных счетов или диалогов персонажей. Исторические сцены — иллюстративные реконструкции документально подтверждённых публичных событий и решений институтов. Историческое повествование обобщает документы и не подаётся как дословная речь. История прямо различает иммобилизованные резервы Центрального банка, все активы Российской Федерации и счета всех российских граждан. Она не рассматривает причины международного конфликта и не оценивает легитимность, оправданность или правильность санкций; её предмет — исключительно то, как хранение и юрисдикция могут влиять на доступ к государственным резервам. Она различает иммобилизацию и конфискацию и разграничивает три суммы: примерно 630 миллиардов долларов США — общий объём резервов, примерно 300 миллиардов долларов США — иммобилизовано по всему миру и примерно 210 миллиардов евро — иммобилизовано именно в ЕС."
+    ]
+  }
+}

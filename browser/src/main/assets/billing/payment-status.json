@@ -1,0 +1,7 @@
+{
+  "sk": {"inv_pending": "Čaká sa na platbu"},
+  "en": {"inv_pending": "Payment pending"},
+  "de": {"inv_pending": "Zahlung ausstehend"},
+  "pl": {"inv_pending": "Oczekiwanie na płatność"},
+  "ru": {"inv_pending": "Ожидается платёж"}
+}

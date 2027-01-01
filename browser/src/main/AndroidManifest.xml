@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <queries>
+        <package android:name="app.phantom" />
+    </queries>
+    <application
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Nein">
+        <provider
+            android:name=".UpdateProvider"
+            android:authorities="${applicationId}.updates"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+        <provider
+            android:name=".billing.io.BillingShareProvider"
+            android:authorities="${applicationId}.billing-share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+        <activity android:name=".billing.BillingHomeActivity" />
+        <activity android:name=".billing.invoice.InvoiceListActivity" />
+        <activity android:name=".billing.invoice.InvoiceEditActivity" />
+        <activity android:name=".billing.employer.EmployersActivity" />
+        <activity android:name=".billing.employer.EmployerEditActivity" />
+        <activity android:name=".billing.expense.ExpensesActivity" />
+        <activity android:name=".billing.expense.ExpenseDetailActivity" />
+        <activity android:name=".billing.document.DocumentsActivity" />
+        <activity android:name=".billing.document.DocumentDetailActivity" />
+        <activity android:name=".billing.overview.OverviewActivity" />
+        <activity android:name=".billing.work.WorkLogActivity" />
+        <activity android:name=".billing.settings.BillingSettingsActivity" />
+        <activity android:name=".ComicActivity" />
+        <activity android:name=".ComicSourcesActivity" />
+        <activity
+            android:name=".AppLinkActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="neincoin.eu" />
+                <data android:pathPrefix="/comic/" />
+                <data android:pathPrefix="/comics/" />
+                <data android:pathPrefix="/news/" />
+                <data android:pathPrefix="/nft/" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MediaActivity" />
+        <activity
+            android:name=".NftGalleryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MarketplaceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MarketplaceCatalogActivity"
+            android:exported="false" />
+        <activity android:name=".PdfActivity" />
+        <activity android:name=".PdfToolsActivity" />
+        <activity
+            android:name=".BiometricLockActivity"
+            android:excludeFromRecents="true"
+            android:exported="false" />
+        <activity android:name=".SettingsActivity" />
+        <activity
+            android:name=".AppBackupActivity"
+            android:exported="false" />
+        <activity android:name=".WalletActivity" />
+        <activity
+            android:name=".WalletHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SendPaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SendNftActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SolanaPayScanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReceivePaymentActivity"
+            android:exported="false" />
+        <activity android:name=".WebActivity" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

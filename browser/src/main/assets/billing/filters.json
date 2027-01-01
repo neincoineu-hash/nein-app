@@ -1,0 +1,67 @@
+{
+  "sk": {
+    "inv_search": "Hľadať číslo, projekt, popis alebo klienta",
+    "inv_all_statuses": "Všetky stavy platby",
+    "inv_date_from": "Vystavené od (d.M.rrrr)",
+    "inv_date_to": "Vystavené do (d.M.rrrr)",
+    "doc_search": "Hľadať názov alebo dátum",
+    "doc_date_from": "Dátum od (RRRR-MM-DD)",
+    "doc_date_to": "Dátum do (RRRR-MM-DD)",
+    "filter_apply": "Použiť dátumový filter",
+    "filter_clear": "Zrušiť filtre",
+    "filter_empty": "Žiadne výsledky pre zvolené filtre.",
+    "filter_date_order": "Dátum do nesmie byť pred dátumom od."
+  },
+  "en": {
+    "inv_search": "Search number, project, description or client",
+    "inv_all_statuses": "All payment statuses",
+    "inv_date_from": "Issued from (d.M.yyyy)",
+    "inv_date_to": "Issued to (d.M.yyyy)",
+    "doc_search": "Search title or date",
+    "doc_date_from": "Date from (YYYY-MM-DD)",
+    "doc_date_to": "Date to (YYYY-MM-DD)",
+    "filter_apply": "Apply date filter",
+    "filter_clear": "Clear filters",
+    "filter_empty": "No results match the selected filters.",
+    "filter_date_order": "The end date cannot be before the start date."
+  },
+  "de": {
+    "inv_search": "Nummer, Projekt, Beschreibung oder Kunde suchen",
+    "inv_all_statuses": "Alle Zahlungsstatus",
+    "inv_date_from": "Ausgestellt von (d.M.JJJJ)",
+    "inv_date_to": "Ausgestellt bis (d.M.JJJJ)",
+    "doc_search": "Titel oder Datum suchen",
+    "doc_date_from": "Datum von (JJJJ-MM-TT)",
+    "doc_date_to": "Datum bis (JJJJ-MM-TT)",
+    "filter_apply": "Datumsfilter anwenden",
+    "filter_clear": "Filter zurücksetzen",
+    "filter_empty": "Keine Ergebnisse für die ausgewählten Filter.",
+    "filter_date_order": "Das Enddatum darf nicht vor dem Startdatum liegen."
+  },
+  "pl": {
+    "inv_search": "Szukaj numeru, projektu, opisu lub klienta",
+    "inv_all_statuses": "Wszystkie statusy płatności",
+    "inv_date_from": "Wystawione od (d.M.rrrr)",
+    "inv_date_to": "Wystawione do (d.M.rrrr)",
+    "doc_search": "Szukaj tytułu lub daty",
+    "doc_date_from": "Data od (RRRR-MM-DD)",
+    "doc_date_to": "Data do (RRRR-MM-DD)",
+    "filter_apply": "Zastosuj filtr daty",
+    "filter_clear": "Wyczyść filtry",
+    "filter_empty": "Brak wyników dla wybranych filtrów.",
+    "filter_date_order": "Data końcowa nie może być wcześniejsza niż początkowa."
+  },
+  "ru": {
+    "inv_search": "Поиск по номеру, проекту, описанию или клиенту",
+    "inv_all_statuses": "Все статусы оплаты",
+    "inv_date_from": "Выставлен с (д.М.гггг)",
+    "inv_date_to": "Выставлен по (д.М.гггг)",
+    "doc_search": "Поиск по названию или дате",
+    "doc_date_from": "Дата с (ГГГГ-ММ-ДД)",
+    "doc_date_to": "Дата по (ГГГГ-ММ-ДД)",
+    "filter_apply": "Применить фильтр даты",
+    "filter_clear": "Сбросить фильтры",
+    "filter_empty": "Нет результатов для выбранных фильтров.",
+    "filter_date_order": "Конечная дата не может быть раньше начальной."
+  }
+}

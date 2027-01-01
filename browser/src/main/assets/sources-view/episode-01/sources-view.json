@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "episode-01/",
+  "episodeTitles": {
+    "sk": "1. diel · Amerika, 1933",
+    "en": "Episode 1 · America, 1933",
+    "de": "1. Teil · Amerika, 1933",
+    "ru": "1-я серия · Америка, 1933"
+  },
+  "documents": [
+    {
+      "url": "https://dh.scu.edu/exhibits/files/original/205/5823/1714567515615.jpg",
+      "panels": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        16,
+        17
+      ],
+      "titles": {
+        "sk": "Výkonný príkaz 6102: odovzdanie zlatých mincí, tehličiek a certifikátov",
+        "en": "Executive Order 6102: delivery of gold coin, bullion and certificates",
+        "de": "Executive Order 6102: Abgabe von Goldmünzen, Goldbarren und Goldzertifikaten",
+        "ru": "Указ № 6102: сдача золотых монет, слитков и сертификатов"
+      },
+      "descriptions": {
+        "sk": "Príkaz vyžadoval odovzdať zlaté mince, tehličky a certifikáty do 1. mája 1933, s výnimkami a platbou v inej forme mincí alebo meny.",
+        "en": "The order required delivery of covered gold coin, bullion and certificates by 1 May 1933, with exemptions and payment in another form of coin or currency.",
+        "de": "Der Erlass verlangte die Abgabe der erfassten Goldmünzen, Goldbarren und Zertifikate bis zum 1. Mai 1933, mit Ausnahmen und Zahlung in anderem Geld.",
+        "ru": "Указ требовал сдать охваченные золотые монеты, слитки и сертификаты до 1 мая 1933 года, предусматривал исключения и оплату другими деньгами."
+      }
+    },
+    {
+      "url": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+      "panels": [
+        5,
+        7,
+        8,
+        19,
+        20
+      ],
+      "titles": {
+        "sk": "Rooseveltov zlatý program",
+        "en": "Roosevelt's Gold Program",
+        "de": "Roosevelts Goldprogramm",
+        "ru": "Золотая программа Рузвельта"
+      },
+      "descriptions": {
+        "sk": "Historický kontext bankovej krízy v roku 1933 a následnej menovej politiky. Ilustrované postavy a dialógy nie sú archívnym dôkazom.",
+        "en": "Historical context for the 1933 banking crisis and subsequent monetary policy. The illustrated characters and dialogue are not archival evidence.",
+        "de": "Historischer Kontext der Bankenkrise von 1933 und der anschließenden Geldpolitik. Die illustrierten Figuren und Dialoge sind keine Archivbelege.",
+        "ru": "Исторический контекст банковского кризиса 1933 года и последующей денежной политики. Нарисованные персонажи и диалоги не являются архивными свидетельствами."
+      }
+    },
+    {
+      "url": "https://www.federalreservehistory.org/essays/gold-reserve-act",
+      "panels": [
+        19,
+        20
+      ],
+      "titles": {
+        "sk": "Zákon o zlatých rezervách z roku 1934",
+        "en": "Gold Reserve Act of 1934",
+        "de": "Gold Reserve Act von 1934",
+        "ru": "Закон о золотом резерве 1934 года"
+      },
+      "descriptions": {
+        "sk": "Oficiálna cena zlata sa zmenila na 35 USD za uncu a znížila sa zlatá hodnota dolára.",
+        "en": "The official price of gold changed to 35 USD per ounce and the gold value of the dollar was reduced.",
+        "de": "Der offizielle Goldpreis wurde auf 35 US-Dollar pro Unze festgelegt und der Goldwert des Dollar verringert.",
+        "ru": "Официальная цена золота изменилась до 35 долларов за унцию, а золотое содержание доллара было снижено."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Historické udalosti vychádzajú z dokumentov. Postavy obyčajných ľudí, Rooseveltove repliky a repliky poradcu sú dramatizované; repliky nie sú doslovnými citáciami. Vygenerované scény sú ilustráciami, nie archívnymi dôkazmi presného priebehu udalostí."
+    ],
+    "en": [
+      "Historical events are based on documents. Ordinary people, Roosevelt's spoken dialogue and the adviser's dialogue are dramatized, not verbatim quotations. Generated scenes are illustrations, not archival evidence of the exact events."
+    ],
+    "de": [
+      "Die historischen Ereignisse beruhen auf Dokumenten. Die Figuren einfacher Leute sowie die Dialogrepliken Roosevelts und seines Beraters sind dramatisiert; die Repliken sind keine wörtlichen Zitate. Die generierten Szenen sind Illustrationen, keine Archivbelege für den genauen Verlauf der Ereignisse."
+    ],
+    "ru": [
+      "Исторические события основаны на документах. Образы обычных людей, реплики Рузвельта и реплики советника драматизированы; реплики не являются дословными цитатами. Сгенерированные сцены — иллюстрации, а не архивные свидетельства точного хода событий."
+    ]
+  }
+}

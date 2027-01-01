@@ -1,0 +1,20 @@
+{
+  "sk": {
+    "backup_title": "Záloha a obnovenie"
+  },
+  "en": {
+    "backup_title": "Backup and restore"
+  },
+  "cs": {
+    "backup_title": "Záloha a obnovení"
+  },
+  "de": {
+    "backup_title": "Sicherung und Wiederherstellung"
+  },
+  "pl": {
+    "backup_title": "Kopia zapasowa i przywracanie"
+  },
+  "ru": {
+    "backup_title": "Резервное копирование и восстановление"
+  }
+}

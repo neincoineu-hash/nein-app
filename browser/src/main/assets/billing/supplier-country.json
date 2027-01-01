@@ -1,0 +1,7 @@
+{
+  "sk": {"supplier_country": "Krajina dodávateľa (ISO kód)"},
+  "en": {"supplier_country": "Supplier country (ISO code)"},
+  "de": {"supplier_country": "Land des Lieferanten (ISO-Code)"},
+  "pl": {"supplier_country": "Kraj dostawcy (kod ISO)"},
+  "ru": {"supplier_country": "Страна поставщика (код ISO)"}
+}

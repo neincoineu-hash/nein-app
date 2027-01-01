@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "episode-02/",
+  "episodeTitles": {
+    "sk": "2. diel · Nemecko, 1936",
+    "en": "Episode 2 · Germany, 1936",
+    "de": "2. Teil · Deutschland, 1936",
+    "ru": "2-я серия · Германия, 1936"
+  },
+  "documents": [
+    {
+      "url": "https://www.nber.org/system/files/chapters/c9477/c9477.pdf",
+      "panels": [
+        2,
+        7,
+        8,
+        13,
+        14,
+        15
+      ],
+      "titles": {
+        "sk": "Bankový systém a devízové kontroly v nacistickom Nemecku",
+        "en": "The banking system and foreign-exchange controls in Nazi Germany",
+        "de": "Bankensystem und Devisenkontrollen im nationalsozialistischen Deutschland",
+        "ru": "Банковская система и валютный контроль в нацистской Германии"
+      },
+      "descriptions": {
+        "sk": "Dokument popisuje devízové kontroly a systém povolení pre platby do zahraničia. Netvrdí sa, že v roku 1936 boli všeobecne zhabané úspory alebo zlato.",
+        "en": "The document describes foreign-exchange controls and the permission system governing payments abroad. It does not support a claim of universal confiscation of savings or gold in 1936.",
+        "de": "Das Dokument beschreibt Devisenkontrollen und das Genehmigungssystem für Auslandszahlungen. Es belegt keine allgemeine Beschlagnahme von Ersparnissen oder Gold im Jahr 1936.",
+        "ru": "Документ описывает валютный контроль и разрешительный порядок платежей за границу. Он не подтверждает всеобщую конфискацию сбережений или золота в 1936 году."
+      }
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/hitler-s-confidential-memo-on-autarky-august-1936.pdf",
+      "panels": [
+        5
+      ],
+      "titles": {
+        "sk": "Hitlerova dôverná poznámka o autarkii, august 1936",
+        "en": "Hitler's Confidential Memo on Autarky, August 1936",
+        "de": "Hitlers vertrauliches Memorandum zur Autarkie, August 1936",
+        "ru": "Секретный меморандум Гитлера об автаркии, август 1936 года"
+      },
+      "descriptions": {
+        "sk": "Poznámka dokumentuje Štvorročný plán a centrálne riadené hospodárske priority. Text rozhlasu v komikse je dramatizované zhrnutie, nie doslovný citát.",
+        "en": "The memo documents the Four-Year Plan and centrally directed economic priorities. The comic's radio wording is a dramatized summary, not a verbatim quotation.",
+        "de": "Das Memorandum dokumentiert den Vierjahresplan und zentral gelenkte Wirtschaftsprioritäten. Der Radiotext im Comic ist eine dramatisierte Zusammenfassung, kein wörtliches Zitat.",
+        "ru": "Меморандум документирует четырёхлетний план и централизованные экономические приоритеты. Радиотекст в комиксе — художественное резюме, а не дословная цитата."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Historické udalosti a inštitúcie vychádzajú z dokumentov. Elsa, Leni, ich príbuzní, bankoví zamestnanci, všetky osobné dialógy a konkrétny príbeh o zaobstaraní lieku vo Švajčiarsku sú vymyslené a dramatizované, nejde o archívne dôkazy ani doslovné citácie. Príbeh sa zaoberá kontrolou nad používaním a prevodom finančných prostriedkov; netvrdí, že všetky nemecké úspory boli v roku 1936 skonfiškované."
+    ],
+    "en": [
+      "Historical events and institutions are based on documents. Elsa, Leni, their relatives, bank employees, all personal dialogue and the specific Swiss medicine errand are fictional dramatizations, not archival evidence or verbatim quotations. The story concerns control over the use and transfer of funds, not a claim that all German savings were confiscated in 1936."
+    ],
+    "de": [
+      "Historische Ereignisse und Institutionen beruhen auf Dokumenten. Elsa, Leni, ihre Angehörigen, die Bankangestellten, sämtliche Dialoge der Figuren und die konkrete Besorgung eines Medikaments in der Schweiz sind frei erfunden und dramatisiert, keine Archivbelege oder wörtlichen Zitate. Die Geschichte handelt von der Kontrolle über die Verwendung und Überweisung von Geldern; sie behauptet nicht, dass alle deutschen Ersparnisse 1936 konfisziert wurden."
+    ],
+    "ru": [
+      "Исторические события и институты основаны на документах. Эльза, Лени, их родственники, сотрудники банков, все диалоги персонажей и конкретная поездка в Швейцарию за лекарством вымышлены и драматизированы; они не являются архивными свидетельствами или дословными цитатами. История посвящена контролю над использованием и переводом денежных средств, а не утверждению, что все немецкие сбережения были конфискованы в 1936 году."
+    ]
+  }
+}

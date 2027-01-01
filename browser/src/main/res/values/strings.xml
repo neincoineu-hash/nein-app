@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">N€IN</string>
+    <string name="pdf_reader">PDF čítačka</string>
+    <string name="menu">Menu</string>
+    <string name="back">Späť</string>
+    <string name="loading">Načítava sa…</string>
+    <string name="pdf_empty">Otvorte PDF odkazom v prehliadači.</string>
+    <string name="pdf_error">PDF sa nepodarilo otvoriť.</string>
+    <string name="zoom_in">Priblížiť</string>
+    <string name="zoom_out">Oddialiť</string>
+    <string name="page">Strana %1$d / %2$d</string>
+</resources>

@@ -1,0 +1,7 @@
+{
+  "sk": {"ex_total": "Súčet %1$s: %2$s"},
+  "en": {"ex_total": "Total %1$s: %2$s"},
+  "de": {"ex_total": "Gesamt %1$s: %2$s"},
+  "pl": {"ex_total": "Suma %1$s: %2$s"},
+  "ru": {"ex_total": "Итого %1$s: %2$s"}
+}

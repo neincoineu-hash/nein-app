@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T22:30:00Z",
+  "groups": [
+    {
+      "titles": ["1. séria · Minulosť", "Series 1 · History", "Serie 1 · Geschichte", "Серия 1 · История"],
+      "episodes": [
+        {"titles": ["1. diel · Amerika, 1933", "Episode 1 · America, 1933", "1. Teil · Amerika, 1933", "1-я серия · Америка, 1933"], "path": "episode-01/", "version": "", "panelCount": 24, "extension": "webp", "publishedBase": "https://neincoin.eu/comic/"},
+        {"titles": ["2. diel · Nemecko, 1936", "Episode 2 · Germany, 1936", "2. Teil · Deutschland, 1936", "2-я серия · Германия, 1936"], "path": "episode-02/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["3. diel · Československo, 1953", "Episode 3 · Czechoslovakia, 1953", "3. Teil · Tschechoslowakei, 1953", "3-я серия · Чехословакия, 1953"], "path": "episode-03/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["4. diel · Kanada, 2022", "Episode 4 · Canada, 2022", "4. Teil · Kanada, 2022", "4-я серия · Канада, 2022"], "path": "episode-04/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["5. diel · Rusko, 2022", "Episode 5 · Russia, 2022", "5. Teil · Russland, 2022", "5-я серия · Россия, 2022"], "path": "episode-05/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null}
+      ]
+    },
+    {
+      "titles": ["2. séria · Prítomnosť a dystopická budúcnosť", "Series 2 · Present and a Dystopian Future", "Serie 2 · Gegenwart und dystopische Zukunft", "Серия 2 · Настоящее и антиутопическое будущее"],
+      "episodes": [
+        {"titles": ["1. diel · Najprv dobrovoľne", "Episode 1 · Voluntary at First", "1. Teil · Zuerst freiwillig", "1-я серия · Сначала добровольно"], "path": "possible-future/episode-01/", "version": "v2", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["2. diel · Cena poslušnosti", "Episode 2 · The Price of Obedience", "2. Teil · Der Preis des Gehorsams", "2-я серия · Цена послушания"], "path": "possible-future/episode-02/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["3. diel · Posledná bankovka", "Episode 3 · The Last Banknote", "3. Teil · Der letzte Geldschein", "3-я серия · Последняя банкнота"], "path": "possible-future/episode-03/", "version": "v2", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["4. diel · Právo povedať nie", "Episode 4 · The Right to Say No", "4. Teil · Das Recht, Nein zu sagen", "4-я серия · Право сказать нет"], "path": "possible-future/episode-04/", "version": "v3", "panelCount": 18, "extension": "webp", "publishedBase": null},
+        {"titles": ["5. diel · Bez povolenia", "Episode 5 · Without Permission", "5. Teil · Ohne Erlaubnis", "5-я серия · Без разрешения"], "path": "possible-future/episode-05/", "version": "v1", "panelCount": 18, "extension": "webp", "publishedBase": null}
+      ]
+    },
+    {
+      "titles": ["3. séria · Dokumentovaná súčasnosť", "Series 3 · Documented Present", "Serie 3 · Dokumentierte Gegenwart", "Серия 3 · Задокументированное настоящее"],
+      "episodes": [
+        {"titles": ["1. diel · Hotovosť je legálna", "Episode 1 · Cash Is Legal", "1. Teil · Bargeld ist legal", "1-я серия · Наличные разрешены законом"], "path": "present/episode-01/", "version": "v1", "panelCount": 24, "extension": "png", "publishedBase": null},
+        {"titles": ["2. diel · Predaná záchrana", "Episode 2 · The Rescue They Sold Us", "2. Teil · Die verkaufte Rettung", "2-я серия · Проданное спасение"], "path": "present/episode-02/", "version": "v1", "panelCount": 20, "extension": "png", "publishedBase": null}
+      ]
+    },
+    {
+      "titles": ["Bonusy", "Bonus Episodes", "Bonusfolgen", "Бонусные серии"],
+      "episodes": [
+        {"titles": ["Digitálne peniaze áno. Centrálna kontrola nie.", "Digital Money, Yes. Central Control, No.", "Digitales Geld ja. Zentrale Kontrolle nein.", "Цифровые деньги — да. Центральный контроль — нет."], "path": "bonus/episode-01/", "version": "v1", "panelCount": 8, "extension": "webp", "publishedBase": null}
+      ]
+    }
+  ]
+}

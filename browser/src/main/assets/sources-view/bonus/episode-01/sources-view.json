@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "kind": "fiction",
+  "path": "bonus/episode-01/",
+  "episodeTitles": {
+    "sk": "Digitálne peniaze áno. Centrálna kontrola nie.",
+    "en": "Digital Money, Yes. Central Control, No.",
+    "de": "Digitales Geld ja. Zentrale Kontrolle nein.",
+    "ru": "Цифровые деньги — да. Центральный контроль — нет."
+  },
+  "documents": [],
+  "notices": {
+    "sk": [
+      "Bonusová epizóda nie je historická rekonštrukcia ani finančné poradenstvo. Otec a dcéra sú fiktívne postavy. Bankové obmedzenie je ilustračný príklad, nie tvrdenie o konkrétnom účte. Decentralizácia neznamená garanciu ceny, bezpečnosti ani zisku.",
+      "N€IN je použitý iba ako príklad tokenu s odstránenými autoritami. Diel neobsahuje výzvu na nákup, odhad ceny alebo sľub výnosu."
+    ],
+    "en": [
+      "This bonus episode is neither a historical reconstruction nor financial advice. The father and daughter are fictional characters. The banking restriction is an illustrative example, not a claim about a specific account. Decentralization is not a guarantee of price, security, or profit.",
+      "N€IN is used only as an example of a token with revoked authorities. This work contains no call to buy, price estimate, or promise of returns."
+    ],
+    "de": [
+      "Diese Bonusfolge ist weder eine historische Rekonstruktion noch eine Finanzberatung. Vater und Tochter sind fiktive Figuren. Die Einschränkung durch die Bank ist ein illustratives Beispiel, keine Behauptung über ein bestimmtes Konto. Dezentralisierung ist keine Garantie für den Preis, die Sicherheit oder einen Gewinn.",
+      "N€IN wird ausschließlich als Beispiel für einen Token verwendet, dessen Berechtigungen entzogen wurden. Das Werk enthält keine Aufforderung zum Kauf, keine Preisschätzung und kein Renditeversprechen."
+    ],
+    "ru": [
+      "Этот бонусный эпизод не является ни исторической реконструкцией, ни финансовой консультацией. Отец и дочь — вымышленные персонажи. Банковское ограничение — иллюстративный пример, а не утверждение о конкретном счёте. Децентрализация не является гарантией цены, безопасности или прибыли.",
+      "N€IN используется только в качестве примера токена, у которого отозваны полномочия. В произведении нет призыва к покупке, оценки цены или обещания дохода."
+    ]
+  }
+}

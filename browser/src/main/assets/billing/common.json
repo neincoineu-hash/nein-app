@@ -1,0 +1,7 @@
+{
+  "sk": {"billing_title":"Faktúry","cancel":"Zrušiť","confirm":"Potvrdiť","ok":"OK","delete":"Odstrániť","save":"Uložiť","back":"Späť","add":"Pridať","edit":"Upraviť","year":"Rok","yes":"Áno","no":"Nie"},
+  "en": {"billing_title":"Invoices","cancel":"Cancel","confirm":"Confirm","ok":"OK","delete":"Delete","save":"Save","back":"Back","add":"Add","edit":"Edit","year":"Year","yes":"Yes","no":"No"},
+  "de": {"billing_title":"Rechnungen","cancel":"Abbrechen","confirm":"Bestätigen","ok":"OK","delete":"Löschen","save":"Speichern","back":"Zurück","add":"Hinzufügen","edit":"Bearbeiten","year":"Jahr","yes":"Ja","no":"Nein"},
+  "pl": {"billing_title":"Faktury","cancel":"Anuluj","confirm":"Potwierdź","ok":"OK","delete":"Usuń","save":"Zapisz","back":"Wstecz","add":"Dodaj","edit":"Edytuj","year":"Rok","yes":"Tak","no":"Nie"},
+  "ru": {"billing_title":"Счета","cancel":"Отмена","confirm":"Подтвердить","ok":"ОК","delete":"Удалить","save":"Сохранить","back":"Назад","add":"Добавить","edit":"Изменить","year":"Год","yes":"Да","no":"Нет"}
+}

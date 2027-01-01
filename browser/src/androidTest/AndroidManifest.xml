@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation
+        android:name=".PdfContinuousViewInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.AppBackupInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.invoice.InvoiceUiInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.data.BillingDbInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.invoice.InvoiceModuleInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.invoice.InvoiceUblInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.overview.OverviewInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.employer.EmployerArchiveInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.billing.backup.BillingBackupInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.WalletSettingsBackupInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.ComicSourcesInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.NewsNavigationInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.NewsVideoInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+    <instrumentation
+        android:name="eu.neincoin.app.NewsVideoOfflineInstrumentedTest"
+        android:targetPackage="eu.neincoin.app.debug"
+        android:handleProfiling="false"
+        android:functionalTest="false" />
+</manifest>

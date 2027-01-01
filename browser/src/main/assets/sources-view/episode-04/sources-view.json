@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "episode-04/",
+  "episodeTitles": {
+    "sk": "4. diel · Kanada, 2022",
+    "en": "Episode 4 · Canada, 2022",
+    "de": "4. Teil · Kanada, 2022",
+    "ru": "4-я серия · Канада, 2022"
+  },
+  "documents": [
+    {
+      "url": "https://publicorderemergencycommission.ca/files/exhibits/HRF00001221.pdf?t=1668701233",
+      "panels": [
+        3
+      ],
+      "titles": {
+        "sk": "Komisia pre mimoriadnu situáciu: časová os Freedom Convoy",
+        "en": "Public Order Emergency Commission: Freedom Convoy timeline",
+        "de": "Commission für den Notstand der öffentlichen Ordnung: Freedom-Convoy-Zeitleiste",
+        "ru": "Комиссия по чрезвычайному положению: хронология «Конвоя свободы»"
+      },
+      "descriptions": {
+        "sk": "Dokument opisuje pozadie Freedom Convoy vrátane očkovacej povinnosti pre cezhraničných vodičov a januárovej časovej osi.",
+        "en": "The document describes the Freedom Convoy background, including the cross-border vaccination requirement and January 2022 timeline.",
+        "de": "Das Dokument beschreibt den Hintergrund des Freedom Convoy, darunter die Impfpflicht für grenzüberschreitende Fahrer und die Januar-2022-Zeitleiste.",
+        "ru": "Документ описывает предысторию «Конвоя свободы», включая требование вакцинации для трансграничных водителей и хронологию января 2022 года."
+      }
+    },
+    {
+      "url": "https://publicorderemergencycommission.ca/files/documents/Final-Report/Vol-2-Report-of-the-Public-Inquiry-into-the-2022-Public-Order-Emergency.pdf",
+      "panels": [
+        4
+      ],
+      "titles": {
+        "sk": "Správa verejného vyšetrovania mimoriadnej situácie z roku 2022, zväzok 2",
+        "en": "Report of the Public Inquiry into the 2022 Public Order Emergency, Volume 2",
+        "de": "Bericht der öffentlichen Untersuchung zum Notstand der öffentlichen Ordnung 2022, Band 2",
+        "ru": "Отчёт публичного расследования чрезвычайного положения 2022 года, том 2"
+      },
+      "descriptions": {
+        "sk": "Dokumentárny opis protestov a blokád v Ottawe a ich dôsledkov.",
+        "en": "A documentary account of the Ottawa protests and blockades and their effects.",
+        "de": "Eine dokumentarische Darstellung der Proteste und Blockaden in Ottawa und ihrer Auswirkungen.",
+        "ru": "Документальное описание протестов и блокад в Оттаве и их последствий."
+      }
+    },
+    {
+      "url": "https://www.canada.ca/en/department-finance/news/2022/02/canada-invokes-the-emergencies-act-to-limit-funding-of-illegal-blockades-and-restore-public-order.html",
+      "panels": [
+        6,
+        8,
+        9
+      ],
+      "titles": {
+        "sk": "Kanada aktivuje Emergencies Act na obmedzenie financovania nezákonných blokád",
+        "en": "Canada invokes the Emergencies Act to limit funding of illegal blockades",
+        "de": "Kanada aktiviert den Emergencies Act zur Begrenzung der Finanzierung illegaler Blockaden",
+        "ru": "Канада применяет Закон о чрезвычайных ситуациях для ограничения финансирования незаконных блокад"
+      },
+      "descriptions": {
+        "sk": "Vláda vyhlásila mimoriadnu situáciu 14. februára 2022 a oznámila dočasné zastavenie finančných služieb súvisiacich s nezákonnými blokádami; účty mohli byť zmrazené alebo pozastavené bez súdneho príkazu. Opatrenia sa netýkali každého protestujúceho.",
+        "en": "The government declared the emergency on 14 February 2022 and announced temporary cessation of financial services connected to illegal blockades; accounts could be frozen or suspended without a court order. The measures did not apply to every protester.",
+        "de": "Die Regierung rief am 14. Februar 2022 den Notstand aus und kündigte die vorübergehende Einstellung von Finanzdienstleistungen im Zusammenhang mit illegalen Blockaden an; Konten konnten ohne Gerichtsbeschluss eingefroren oder ausgesetzt werden. Die Maßnahmen galten nicht für jeden Protestierenden.",
+        "ru": "Правительство объявило чрезвычайное положение 14 февраля 2022 года и временное прекращение финансовых услуг, связанных с незаконными блокадами; счета могли замораживаться без судебного решения. Меры не касались каждого протестующего."
+      }
+    },
+    {
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2022-22/FullText.HTML",
+      "panels": [
+        5,
+        7
+      ],
+      "titles": {
+        "sk": "Nariadenie o núdzových hospodárskych opatreniach SOR/2022-22",
+        "en": "Emergency Economic Measures Order, SOR/2022-22",
+        "de": "Emergency Economic Measures Order, SOR/2022-22",
+        "ru": "Распоряжение о чрезвычайных экономических мерах SOR/2022-22"
+      },
+      "descriptions": {
+        "sk": "Nariadenie vymedzuje označenú osobu a povinnosti finančných subjektov zastaviť obchodovanie a nahlásiť príslušný majetok a transakcie.",
+        "en": "The order defines a designated person and the duties of financial entities to cease dealings and disclose relevant property and transactions.",
+        "de": "Die Verordnung definiert ausgewiesene Personen und die Pflichten von Finanzunternehmen, Geschäfte einzustellen und relevante Vermögenswerte und Transaktionen zu melden.",
+        "ru": "Распоряжение определяет обозначенных лиц и обязанности финансовых организаций прекратить операции и раскрыть соответствующее имущество и транзакции."
+      }
+    },
+    {
+      "url": "https://www.publicsafety.gc.ca/cnt/trnsprnc/brfng-mtrls/prlmntry-bndrs/20221013/11-en.aspx?wbdisable=true",
+      "panels": [
+        10,
+        11
+      ],
+      "titles": {
+        "sk": "RCMP: počty zmrazených finančných produktov k 23. februáru 2022",
+        "en": "RCMP: frozen financial product figures as of 23 February 2022",
+        "de": "RCMP: Zahl eingefrorener Finanzprodukte zum 23. Februar 2022",
+        "ru": "КККП: число замороженных финансовых продуктов на 23 февраля 2022 года"
+      },
+      "descriptions": {
+        "sk": "RCMP uvádzala 257 zmrazených finančných produktov vrátane bankových a firemných účtov a kreditných kariet a 57 nahlásených subjektov. Nehlásila osoby, ktoré iba darovali peniaze alebo kúpili suveníry.",
+        "en": "The RCMP listed 257 frozen financial products, including bank accounts, corporate accounts and credit cards, and 57 disclosed entities. It did not disclose people who only donated or bought convoy merchandise.",
+        "de": "Der RCMP nannte 257 eingefrorene Finanzprodukte, darunter Privat- und Firmenkonten sowie Kreditkarten, und 57 gemeldete Personen und Organisationen. Personen, die nur spendeten oder Souvenirs kauften, wurden nicht gemeldet.",
+        "ru": "КККП указала 257 замороженных финансовых продуктов, включая банковские и корпоративные счета и кредитные карты, и 57 раскрытых субъектов. Лица, только делавшие пожертвования или покупавшие сувениры, не раскрывались."
+      }
+    },
+    {
+      "url": "https://www.canada.ca/en/services/policing/emergencies/public-order.html",
+      "panels": [
+        12
+      ],
+      "titles": {
+        "sk": "Zrušenie vyhlásenia mimoriadnej situácie verejného poriadku",
+        "en": "Revocation of the declaration of a public order emergency",
+        "de": "Aufhebung der Erklärung des Notstands der öffentlichen Ordnung",
+        "ru": "Отмена объявления чрезвычайного положения в сфере общественного порядка"
+      },
+      "descriptions": {
+        "sk": "Vyhlásenie mimoriadnej situácie bolo zrušené 23. februára 2022; opatrenia boli dočasné.",
+        "en": "The declaration of a public order emergency was revoked on 23 February 2022; the measures were temporary.",
+        "de": "Die Erklärung des Notstands der öffentlichen Ordnung wurde am 23. Februar 2022 aufgehoben; die Maßnahmen waren befristet.",
+        "ru": "Объявление чрезвычайного положения было отменено 23 февраля 2022 года; меры носили временный характер."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Súčasný otec s dcérou a ich dialógy tvoria opakujúci sa vymyslený rámcový prvok. Kanadská historická časť už nepoužíva vymysleného majiteľa podniku, vymyslenú rodinu ani vymyslený osobný bankový účet. Historické scény sú ilustračnými rekonštrukciami dokumentovaných verejných udalostí, nie zobrazením konkrétnych identifikovateľných súkromných osôb. Panel 8 obsahuje preloženú oficiálnu citáciu; ostatný historický text zhrňa dokumenty a nie je prezentovaný ako doslovná reč. Príbeh netvrdí, že každému kanadskému kamionistovi, protestujúcemu alebo donátorovi zmrazili účet. Rozlišuje právne vlastníctvo finančných prostriedkov alebo nároky na ne od praktického prístupu k nim sprostredkovaného finančnými inštitúciami."
+    ],
+    "en": [
+      "The modern father and daughter and their dialogue are the recurring fictional framing device. The Canadian historical sequence no longer uses an invented business owner, family or personal bank account. Historical scenes are illustrative reconstructions of documented public events, not depictions of specific identifiable private individuals. Panel 8 contains a translated official quotation; other historical narration summarizes documents and is not presented as verbatim speech. The story does not claim that every Canadian trucker, protester or donor had an account frozen. It distinguishes legal ownership or claims to funds from practical access mediated by financial institutions."
+    ],
+    "de": [
+      "Vater und Tochter in der Gegenwart sowie ihre Dialoge bilden das wiederkehrende fiktive Rahmenelement. Die kanadische historische Sequenz verwendet keinen erfundenen Unternehmer, keine erfundene Familie und kein erfundenes persönliches Bankkonto mehr. Die historischen Szenen sind illustrative Rekonstruktionen dokumentierter öffentlicher Ereignisse und keine Darstellungen bestimmter identifizierbarer Privatpersonen. Panel 8 enthält ein übersetztes offizielles Zitat; die übrige historische Erzählung fasst Dokumente zusammen und wird nicht als wörtliche Rede dargestellt. Die Geschichte behauptet nicht, dass bei jedem kanadischen Lkw-Fahrer, Demonstranten oder Spender ein Konto eingefroren wurde. Sie unterscheidet zwischen rechtlichem Eigentum an Geldern oder Ansprüchen darauf und dem praktischen Zugang dazu, der durch Finanzinstitute vermittelt wird."
+    ],
+    "ru": [
+      "Современная сюжетная линия с отцом и дочерью и их диалогами — повторяющийся вымышленный обрамляющий приём. В канадской исторической части больше нет вымышленного владельца бизнеса, вымышленной семьи или вымышленного личного банковского счёта. Исторические сцены — иллюстративные реконструкции документально подтверждённых публичных событий, а не изображения конкретных идентифицируемых частных лиц. В кадре 8 содержится переведённая официальная цитата; остальное историческое повествование обобщает документы и не подаётся как дословная речь. История не утверждает, что у каждого канадского дальнобойщика, протестующего или донора был заморожен счёт. Она различает законное право собственности на денежные средства или права требования к ним и практический доступ к ним, осуществляемый через финансовые институты."
+    ]
+  }
+}

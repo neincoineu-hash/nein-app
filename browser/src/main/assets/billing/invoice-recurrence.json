@@ -1,0 +1,37 @@
+{
+  "sk": {
+    "if_duplicate": "Duplikovať",
+    "if_duplicate_q": "Duplikovať faktúru?",
+    "if_duplicate_msg": "Vytvorí sa nová faktúra s novým číslom a dátumom. Pôvodná faktúra ostane nezmenená.",
+    "inv_overdue": "Po splatnosti",
+    "inv_unpaid": "Nezaplatené"
+  },
+  "en": {
+    "if_duplicate": "Duplicate",
+    "if_duplicate_q": "Duplicate invoice?",
+    "if_duplicate_msg": "A new invoice with a new number and date will be created. The original invoice will remain unchanged.",
+    "inv_overdue": "Overdue",
+    "inv_unpaid": "Unpaid"
+  },
+  "de": {
+    "if_duplicate": "Duplizieren",
+    "if_duplicate_q": "Rechnung duplizieren?",
+    "if_duplicate_msg": "Eine neue Rechnung mit neuer Nummer und neuem Datum wird erstellt. Die ursprüngliche Rechnung bleibt unverändert.",
+    "inv_overdue": "Überfällig",
+    "inv_unpaid": "Unbezahlt"
+  },
+  "pl": {
+    "if_duplicate": "Duplikuj",
+    "if_duplicate_q": "Duplikować fakturę?",
+    "if_duplicate_msg": "Zostanie utworzona nowa faktura z nowym numerem i datą. Oryginalna faktura pozostanie niezmieniona.",
+    "inv_overdue": "Po terminie",
+    "inv_unpaid": "Niezapłacone"
+  },
+  "ru": {
+    "if_duplicate": "Дублировать",
+    "if_duplicate_q": "Дублировать счёт?",
+    "if_duplicate_msg": "Будет создан новый счёт с новым номером и датой. Исходный счёт останется без изменений.",
+    "inv_overdue": "Просрочено",
+    "inv_unpaid": "Не оплачено"
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="nein-wallet.xml" />
+    <exclude domain="sharedpref" path="nein-wallet-secure.xml" />
+    <exclude domain="sharedpref" path="nein-billing-secure.xml" />
+    <exclude domain="sharedpref" path="nein-google-drive-token.xml" />
+    <exclude domain="sharedpref" path="nein-mobile-link.xml" />
+    <exclude domain="sharedpref" path="nein-mobile-link-server.xml" />
+    <exclude domain="database" path="faktury.db" />
+    <exclude domain="database" path="faktury.db-wal" />
+    <exclude domain="database" path="faktury.db-shm" />
+    <exclude domain="database" path="faktury.db-journal" />
+    <exclude domain="file" path="billing" />
+</full-backup-content>

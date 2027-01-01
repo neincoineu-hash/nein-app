@@ -1,0 +1,37 @@
+{
+  "sk": {
+    "payments_title": "Faktúry a platby",
+    "payments_received": "Uhradené spolu",
+    "payments_outstanding": "Ešte treba uhradiť",
+    "payments_open": "Zobraziť faktúry",
+    "payments_hint": "Súhrn platieb za rok. Klepnutím na prehľad otvoríte faktúry."
+  },
+  "en": {
+    "payments_title": "Invoices and payments",
+    "payments_received": "Paid total",
+    "payments_outstanding": "Still to pay",
+    "payments_open": "View invoices",
+    "payments_hint": "Payment summary for the year. Tap the summary to open invoices."
+  },
+  "de": {
+    "payments_title": "Rechnungen und Zahlungen",
+    "payments_received": "Bezahlt gesamt",
+    "payments_outstanding": "Noch zu zahlen",
+    "payments_open": "Rechnungen anzeigen",
+    "payments_hint": "Zahlungsübersicht für das Jahr. Tippen Sie auf die Übersicht, um Rechnungen zu öffnen."
+  },
+  "pl": {
+    "payments_title": "Faktury i płatności",
+    "payments_received": "Zapłacone razem",
+    "payments_outstanding": "Pozostało do zapłaty",
+    "payments_open": "Zobacz faktury",
+    "payments_hint": "Podsumowanie płatności za rok. Dotknij podsumowania, aby otworzyć faktury."
+  },
+  "ru": {
+    "payments_title": "Счета и платежи",
+    "payments_received": "Всего оплачено",
+    "payments_outstanding": "Осталось оплатить",
+    "payments_open": "Показать счета",
+    "payments_hint": "Сводка платежей за год. Нажмите на сводку, чтобы открыть счета."
+  }
+}

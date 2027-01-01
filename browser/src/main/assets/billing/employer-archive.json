@@ -1,0 +1,37 @@
+{
+  "sk": {
+    "emp_archive": "Odstrániť zo zoznamu",
+    "emp_archive_q": "Odstrániť odberateľa {0} zo zoznamu?",
+    "emp_archive_msg": "Odberateľ sa presunie do archívu. Faktúry ({0}) a ich história zostanú zachované.",
+    "emp_archived": "Archivovaní odberatelia",
+    "emp_restore": "Obnoviť"
+  },
+  "en": {
+    "emp_archive": "Remove from list",
+    "emp_archive_q": "Remove client {0} from the list?",
+    "emp_archive_msg": "The client will be moved to the archive. Invoices ({0}) and their history will be preserved.",
+    "emp_archived": "Archived clients",
+    "emp_restore": "Restore"
+  },
+  "de": {
+    "emp_archive": "Aus der Liste entfernen",
+    "emp_archive_q": "Kunde {0} aus der Liste entfernen?",
+    "emp_archive_msg": "Der Kunde wird ins Archiv verschoben. Rechnungen ({0}) und ihr Verlauf bleiben erhalten.",
+    "emp_archived": "Archivierte Kunden",
+    "emp_restore": "Wiederherstellen"
+  },
+  "pl": {
+    "emp_archive": "Usuń z listy",
+    "emp_archive_q": "Usunąć klienta {0} z listy?",
+    "emp_archive_msg": "Klient zostanie przeniesiony do archiwum. Faktury ({0}) i ich historia zostaną zachowane.",
+    "emp_archived": "Zarchiwizowani klienci",
+    "emp_restore": "Przywróć"
+  },
+  "ru": {
+    "emp_archive": "Убрать из списка",
+    "emp_archive_q": "Убрать клиента {0} из списка?",
+    "emp_archive_msg": "Клиент будет перемещён в архив. Счета ({0}) и их история сохранятся.",
+    "emp_archived": "Клиенты в архиве",
+    "emp_restore": "Восстановить"
+  }
+}

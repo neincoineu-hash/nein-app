@@ -1,0 +1,27 @@
+{
+  "sk": {
+    "if_vat_category": "UBL daňová kategória",
+    "if_invalid_vat_category": "Vyberte platnú UBL kategóriu S, Z, E alebo O.",
+    "if_invalid_vat_category_rate": "Kategórie Z, E a O vyžadujú sadzbu DPH 0 %."
+  },
+  "en": {
+    "if_vat_category": "UBL tax category",
+    "if_invalid_vat_category": "Select a valid UBL category: S, Z, E or O.",
+    "if_invalid_vat_category_rate": "Categories Z, E and O require a 0% VAT rate."
+  },
+  "de": {
+    "if_vat_category": "UBL-Steuerkategorie",
+    "if_invalid_vat_category": "Wählen Sie eine gültige UBL-Kategorie: S, Z, E oder O.",
+    "if_invalid_vat_category_rate": "Die Kategorien Z, E und O erfordern einen MwSt.-Satz von 0 %."
+  },
+  "pl": {
+    "if_vat_category": "Kategoria podatkowa UBL",
+    "if_invalid_vat_category": "Wybierz prawidłową kategorię UBL: S, Z, E lub O.",
+    "if_invalid_vat_category_rate": "Kategorie Z, E i O wymagają stawki VAT 0%."
+  },
+  "ru": {
+    "if_vat_category": "Налоговая категория UBL",
+    "if_invalid_vat_category": "Выберите допустимую категорию UBL: S, Z, E или O.",
+    "if_invalid_vat_category_rate": "Для категорий Z, E и O ставка НДС должна быть 0%."
+  }
+}

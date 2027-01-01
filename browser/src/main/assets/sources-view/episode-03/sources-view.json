@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "documents",
+  "path": "episode-03/",
+  "episodeTitles": {
+    "sk": "3. diel · Československo, 1953",
+    "en": "Episode 3 · Czechoslovakia, 1953",
+    "de": "3. Teil · Tschechoslowakei, 1953",
+    "ru": "3-я серия · Чехословакия, 1953"
+  },
+  "documents": [
+    {
+      "url": "https://www.upn.gov.sk/data/files/upn_letak_menova_reforma_SK_verzia.pdf",
+      "panels": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "titles": {
+        "sk": "Ústav pamäti národa: Menová reforma 1953",
+        "en": "Nation's Memory Institute: The 1953 currency reform",
+        "de": "Institut des Nationales Gedächtnisses: Die Währungsreform von 1953",
+        "ru": "Институт национальной памяти: денежная реформа 1953 года"
+      },
+      "descriptions": {
+        "sk": "Leták opisuje reformu, štvordňovú výmenu, odstupňované straty hotovosti a vkladov aj protesty. Rozlišuje prepočet od reálnej straty hodnoty.",
+        "en": "The leaflet covers the reform, four-day exchange period, graduated losses on cash and deposits, and protests. It distinguishes redenomination from real loss of value.",
+        "de": "Die Broschüre behandelt die Reform, die viertägige Umtauschfrist, gestaffelte Verluste bei Bargeld und Einlagen sowie Proteste. Sie unterscheidet Umstellung und realen Wertverlust.",
+        "ru": "Буклет описывает реформу, четырёхдневный обмен, дифференцированные потери наличных и вкладов и протесты. Он отличает деноминацию от реальной потери стоимости."
+      }
+    },
+    {
+      "url": "https://www.historie.cnb.cz/cs/menova_politika/5_menova_politika_v_podruci_direktivniho_planovani/1_penezni_reforma/",
+      "panels": [
+        4,
+        6,
+        9,
+        10
+      ],
+      "titles": {
+        "sk": "Česká národní banka: Peněžní reforma",
+        "en": "Czech National Bank: The currency reform",
+        "de": "Tschechische Nationalbank: Die Währungsreform",
+        "ru": "Чешский национальный банк: денежная реформа"
+      },
+      "descriptions": {
+        "sk": "ČNB uvádza reformu z 1. júna 1953, prvých 300 starých korún v pomere 5:1, zvyšnú hotovosť 50:1 pre zahrnutých občanov, odstupňované vklady, mzdy 5:1 a menší pokles cien. Nie každý vklad sa prepočítal rovnako.",
+        "en": "The CNB records the 1 June 1953 reform, 300 old koruna exchanged at 5:1 and remaining cash at 50:1 for covered citizens, graduated savings rules, wages at 5:1 and a smaller fall in prices. Not every deposit was treated alike.",
+        "de": "Die CNB dokumentiert die Reform vom 1. Juni 1953: 300 alte Kronen zu 5:1, restliches Bargeld für erfasste Bürger zu 50:1, gestaffelte Spareinlagen, Löhne zu 5:1 und geringer fallende Preise. Nicht jede Einlage wurde gleich behandelt.",
+        "ru": "ЧНБ описывает реформу 1 июня 1953 года: первые 300 старых крон по курсу 5:1, остальные наличные для охваченных граждан по 50:1, дифференцированные вклады, зарплаты по 5:1 и меньшее снижение цен. Не все вклады пересчитывались одинаково."
+      }
+    }
+  ],
+  "notices": {
+    "sk": [
+      "Ján, Anna, úradník, presná výška hotovosti rodiny a všetky osobné dialógy sú vymyslené a dramatizované. Historické pravidlá, výmenné pomery a plzeňské protesty vychádzajú z dokumentov. Znenie v rozhlase je dramatizovaným zhrnutím, nie doslovnou citáciou. Príbeh netvrdí, že každý vklad bol vymenený v tom istom pomere."
+    ],
+    "en": [
+      "Ján, Anna, the clerk, their precise family cash amount and all personal dialogue are fictional dramatizations. Historical rules, exchange ratios and the Plzeň protests are based on documents. The radio wording is a dramatized summary, not a verbatim quotation. The story does not claim every deposit was exchanged at the same ratio."
+    ],
+    "de": [
+      "Ján, Anna, der Angestellte, der genaue Barbetrag der Familie und sämtliche Dialoge der Figuren sind frei erfunden und dramatisiert. Die historischen Regeln, Umtauschverhältnisse und die Pilsener Proteste beruhen auf Dokumenten. Der Wortlaut im Radio ist eine dramatisierte Zusammenfassung, kein wörtliches Zitat. Die Geschichte behauptet nicht, dass jede Einlage zu demselben Verhältnis umgetauscht wurde."
+    ],
+    "ru": [
+      "Ян, Анна, служащий, точная сумма наличных денег семьи и все диалоги персонажей вымышлены и драматизированы. Исторические правила, соотношения обмена и протесты в Пльзене основаны на документах. Текст радиосообщения — драматизированный пересказ, а не дословная цитата. История не утверждает, что каждый вклад обменивался по одному и тому же курсу."
+    ]
+  }
+}
