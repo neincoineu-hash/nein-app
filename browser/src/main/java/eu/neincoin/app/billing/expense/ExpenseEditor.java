@@ -25,9 +25,20 @@ final class ExpenseEditor {
     private ExpenseEditor() {}
 
     static void show(Activity activity, Expense expense, boolean isNew, Callback callback) {
+        show(activity, expense, isNew, null, callback);
+    }
+
+    static AlertDialog showImported(Activity activity, Expense expense, ExpenseSuggestion suggestion,
+                                    Callback callback) {
+        return show(activity, expense, true, suggestion, callback);
+    }
+
+    private static AlertDialog show(Activity activity, Expense expense, boolean isNew,
+                                    ExpenseSuggestion suggestion, Callback callback) {
         LinearLayout fields = AppUi.vertical(activity);
         int padding = AppUi.dp(activity, 20);
         fields.setPadding(padding, 0, padding, 0);
+        addReviewWarning(activity, fields, suggestion);
         EditText title = field(activity, t(activity, "name"), InputType.TYPE_CLASS_TEXT);
         title.setText(expense.title);
         fields.addView(title);
@@ -38,6 +49,16 @@ final class ExpenseEditor {
                 InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_FLAG_DECIMAL | InputType.TYPE_NUMBER_FLAG_SIGNED);
         if (expense.amount != null) amount.setText(String.format(java.util.Locale.ROOT, "%.2f", expense.amount));
         fields.addView(amount);
+        String[] currencies = eu.neincoin.app.FiatCurrencies.values();
+        android.widget.Spinner currency = new android.widget.Spinner(activity);
+        android.widget.ArrayAdapter<String> currencyAdapter = new android.widget.ArrayAdapter<>(activity,
+                android.R.layout.simple_spinner_item, currencies);
+        currencyAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        currency.setAdapter(currencyAdapter);
+        currency.setContentDescription(BillingText.t(activity, "display_currency"));
+        int selectedCurrency = java.util.Arrays.asList(currencies).indexOf(expense.currency);
+        currency.setSelection(Math.max(0, selectedCurrency));
+        fields.addView(currency);
 
         TextView excludedLabel = new TextView(activity);
         excludedLabel.setText(t(activity, "excluded"));
@@ -57,7 +78,7 @@ final class ExpenseEditor {
         ScrollView scroll = new ScrollView(activity);
         scroll.addView(fields);
         AlertDialog dialog = new AlertDialog.Builder(activity)
-                .setTitle(t(activity, "new_expense"))
+                .setTitle(t(activity, suggestion == null ? "new_expense" : "review_title"))
                 .setView(scroll)
                 .setNegativeButton(t(activity, "cancel"), null)
                 .setPositiveButton(t(activity, "save"), null)
@@ -77,6 +98,7 @@ final class ExpenseEditor {
                 expense.title = expenseTitle.isEmpty() ? t(activity, "expense") : expenseTitle;
                 expense.date = expenseDate;
                 expense.amount = expenseAmount;
+                expense.currency = currencies[currency.getSelectedItemPosition()];
                 expense.excluded = excluded;
                 ExpenseStore store = new ExpenseStore(activity);
                 if (isNew) store.insert(expense);
@@ -96,6 +118,21 @@ final class ExpenseEditor {
             if (!saved[0]) callback.discarded();
         });
         dialog.show();
+        return dialog;
+    }
+
+    private static void addReviewWarning(Activity activity, LinearLayout fields,
+                                         ExpenseSuggestion suggestion) {
+        if (suggestion == null) return;
+        java.util.List<ExpenseReview.Field> missing = ExpenseReview.missing(suggestion);
+        if (missing.isEmpty()) return;
+        java.util.List<String> labels = new ArrayList<>();
+        for (ExpenseReview.Field field : missing) labels.add(t(activity, field.labelKey));
+        TextView warning = new TextView(activity);
+        warning.setText(String.format(t(activity, "review_missing"), android.text.TextUtils.join(", ", labels)));
+        warning.setTextColor(eu.neincoin.app.ThemeStore.accent(activity));
+        warning.setPadding(0, 0, 0, AppUi.dp(activity, 12));
+        fields.addView(warning);
     }
 
     static String category(Context context, String category) {

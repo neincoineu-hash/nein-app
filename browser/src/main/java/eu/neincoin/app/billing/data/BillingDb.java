@@ -27,7 +27,7 @@ import java.util.Map;
 
 public final class BillingDb extends SQLiteOpenHelper {
     private static final String NAME = "faktury.db";
-    private static final int VERSION = 17;
+    private static final int VERSION = 18;
     private static final byte[] PLAINTEXT_HEADER = "SQLite format 3\0".getBytes(StandardCharsets.US_ASCII);
     private static final String[] AUXILIARY_SUFFIXES = {"-wal", "-shm", "-journal"};
     private static final String[] REQUIRED_TABLES = {"employers", "invoices", "expenses", "insurance",
@@ -543,7 +543,7 @@ public final class BillingDb extends SQLiteOpenHelper {
         paymentIndexes(db);
         db.execSQL("CREATE TABLE expenses(" +
                 "id INTEGER PRIMARY KEY AUTOINCREMENT," +
-                "title TEXT, date TEXT, amount REAL, excluded REAL DEFAULT 0," +
+                "title TEXT, date TEXT, amount REAL, currency TEXT DEFAULT 'EUR', excluded REAL DEFAULT 0," +
                 "category TEXT DEFAULT '', imagePath TEXT)");
         db.execSQL("CREATE TABLE insurance(" +
                 "id INTEGER PRIMARY KEY AUTOINCREMENT," +
@@ -601,6 +601,7 @@ public final class BillingDb extends SQLiteOpenHelper {
             String currency = eu.neincoin.app.billing.settings.BillingFormat.currency(db);
             db.execSQL("UPDATE invoices SET currency='" + sqlString(currency) + "'");
         }
+        if (oldVersion < 18) column(db, "expenses", "currency", "TEXT DEFAULT 'EUR'");
     }
 
     private static void paymentIndexes(SQLiteDatabase db) {

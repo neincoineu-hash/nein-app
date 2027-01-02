@@ -54,16 +54,33 @@ public final class ExpenseStore {
 
     public double netTotal(String category, Integer year) {
         Filter filter = new Filter(category, year);
-        String sql = "SELECT SUM(COALESCE(amount,0)-COALESCE(excluded,0)) FROM expenses";
-        if (filter.where != null) sql += " WHERE " + filter.where;
-        try (Cursor cursor = db.rawQuery(sql, filter.args)) {
+        String currency = "COALESCE(NULLIF(currency,''),'EUR')='EUR'";
+        String sql = "SELECT SUM(COALESCE(amount,0)-COALESCE(excluded,0)) FROM expenses WHERE " + currency;
+        String[] args = filter.args;
+        if (filter.where != null) {
+            sql += " AND " + filter.where;
+        }
+        try (Cursor cursor = db.rawQuery(sql, args)) {
             return cursor.moveToFirst() && !cursor.isNull(0) ? cursor.getDouble(0) : 0;
         }
     }
 
+    public java.util.Map<String, Double> netTotals(String category, Integer year) {
+        Filter filter = new Filter(category, year);
+        String sql = "SELECT COALESCE(NULLIF(currency,''),'EUR'),"
+                + " SUM(COALESCE(amount,0)-COALESCE(excluded,0)) FROM expenses";
+        if (filter.where != null) sql += " WHERE " + filter.where;
+        sql += " GROUP BY COALESCE(NULLIF(currency,''),'EUR') ORDER BY 1";
+        java.util.Map<String, Double> totals = new java.util.LinkedHashMap<>();
+        try (Cursor cursor = db.rawQuery(sql, filter.args)) {
+            while (cursor.moveToNext()) totals.put(cursor.getString(0), cursor.getDouble(1));
+        }
+        return totals;
+    }
+
     static double netTotal(Iterable<Expense> expenses) {
         double total = 0;
-        for (Expense expense : expenses) total += expense.net();
+        for (Expense expense : expenses) if ("EUR".equals(expense.currency)) total += expense.net();
         return total;
     }
 
@@ -73,6 +90,8 @@ public final class ExpenseStore {
         values.put("date", expense.date);
         if (expense.amount == null) values.putNull("amount");
         else values.put("amount", expense.amount);
+        values.put("currency", eu.neincoin.app.FiatCurrencies.isSupported(expense.currency)
+                ? expense.currency : "EUR");
         values.put("excluded", expense.excluded);
         values.put("category", expense.category);
         values.put("imagePath", expense.imagePath);
@@ -86,6 +105,8 @@ public final class ExpenseStore {
         expense.date = value(cursor, "date");
         int amount = cursor.getColumnIndexOrThrow("amount");
         expense.amount = cursor.isNull(amount) ? null : cursor.getDouble(amount);
+        String currency = value(cursor, "currency");
+        expense.currency = eu.neincoin.app.FiatCurrencies.isSupported(currency) ? currency : "EUR";
         int excluded = cursor.getColumnIndexOrThrow("excluded");
         expense.excluded = cursor.isNull(excluded) ? 0 : cursor.getDouble(excluded);
         expense.category = value(cursor, "category");

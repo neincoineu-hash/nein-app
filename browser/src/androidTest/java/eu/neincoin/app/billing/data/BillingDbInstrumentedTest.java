@@ -36,7 +36,7 @@ public final class BillingDbInstrumentedTest extends Instrumentation {
         Bundle result = new Bundle();
         try {
             runAll(getTargetContext());
-            result.putString("result", "DB17 migration, encryption and key preservation tests passed");
+            result.putString("result", "DB18 migration, encryption and key preservation tests passed");
             finish(Activity.RESULT_OK, result);
         } catch (Throwable error) {
             result.putString("result", android.util.Log.getStackTraceString(error));
@@ -90,11 +90,12 @@ public final class BillingDbInstrumentedTest extends Instrumentation {
             SQLiteDatabase migrated = BillingDb.get(context).db();
             check(migrated.isOpen(), "Migrated SQLCipher database is not open");
             stage("userVersion");
-            check(userVersion(migrated) == 17, "Migration did not upgrade user_version 11 to 17");
+            check(userVersion(migrated) == 18, "Migration did not upgrade user_version 11 to 18");
             stage("integrity");
             checkIntegrity(migrated);
             stage("schema");
-            check(!schema.equals(schema(migrated)), "DB12/DB13/DB14/DB15/DB16/DB17 invoice columns were not added");
+            check(!schema.equals(schema(migrated)),
+                    "DB12/DB13/DB14/DB15/DB16/DB17/DB18 invoice or expense columns were not added");
             stage("counts");
             check(counts.equals(counts(migrated)), "Migration changed table row counts");
             stage("paymentDefaults");
@@ -117,6 +118,8 @@ public final class BillingDbInstrumentedTest extends Instrumentation {
                             && "USD".equals(value(migrated, "invoices", "currency")),
                     "DB17 country, VAT, archive or currency defaults are incorrect: "
                             + value(migrated, "invoices", "currency"));
+            check("EUR".equals(value(migrated, "expenses", "currency", "title", "Paper encrypted")),
+                    "DB18 did not preserve legacy expenses as EUR");
             check(hasObject(migrated, "invoice_payment_reference_unique")
                             && hasObject(migrated, "invoice_payment_signature_unique"),
                     "DB12 unique payment indexes are missing");

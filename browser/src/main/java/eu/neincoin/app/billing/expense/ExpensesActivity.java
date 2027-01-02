@@ -44,6 +44,12 @@ public final class ExpensesActivity extends BillingActivity {
     private Uri pendingCamera;
     private boolean destroyed;
     private boolean printing;
+    private final List<PendingImport> pendingImports = new ArrayList<>();
+    private PendingImport activeImport;
+    private int importAdded;
+    private int importDetected;
+    private int importFailed;
+    private int importSkipped;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -134,8 +140,13 @@ public final class ExpensesActivity extends BillingActivity {
             for (Expense expense : expenses) list.addView(expenseView(expense));
         }
         String selectedYear = year == null ? t(this, "all_years") : String.valueOf(year);
-        total.setText(String.format(t(this, "total"), selectedYear,
-                ExpenseMath.money(store.netTotal(category, year))));
+        StringBuilder totals = new StringBuilder();
+        for (java.util.Map.Entry<String, Double> entry : store.netTotals(category, year).entrySet()) {
+            if (totals.length() > 0) totals.append(" • ");
+            totals.append(ExpenseMath.money(entry.getValue(), entry.getKey()));
+        }
+        if (totals.length() == 0) totals.append(ExpenseMath.money(0));
+        total.setText(String.format(t(this, "total"), selectedYear, totals.toString()));
     }
 
     static String filteredCategory(int position) {
@@ -167,10 +178,12 @@ public final class ExpensesActivity extends BillingActivity {
         title.setTypeface(android.graphics.Typeface.DEFAULT, android.graphics.Typeface.BOLD);
         labels.addView(title);
         labels.addView(muted(expense.date));
-        if (expense.amount != null) labels.addView(muted(String.format(t(this, "gross"), ExpenseMath.money(expense.amount))));
-        if (expense.excluded != 0) labels.addView(muted(String.format(t(this, "excluded_short"), ExpenseMath.money(expense.excluded))));
+        if (expense.amount != null) labels.addView(muted(String.format(t(this, "gross"),
+                ExpenseMath.money(expense.amount, expense.currency))));
+        if (expense.excluded != 0) labels.addView(muted(String.format(t(this, "excluded_short"),
+                ExpenseMath.money(expense.excluded, expense.currency))));
         row.addView(labels, new LinearLayout.LayoutParams(0, -2, 1));
-        TextView net = text(ExpenseMath.money(expense.net()), 16);
+        TextView net = text(ExpenseMath.money(expense.net(), expense.currency), 16);
         net.setTypeface(android.graphics.Typeface.DEFAULT, android.graphics.Typeface.BOLD);
         row.addView(net);
         card.addView(row);
@@ -253,15 +266,14 @@ public final class ExpensesActivity extends BillingActivity {
                 ExpenseSuggestion suggestion = analyze(stored);
                 String title = suggestion.supplier;
                 if (title.isEmpty() && !emptyTitle) title = ExpenseImport.baseName(this, uri);
-                String expenseDate = suggestion.date.isEmpty() ? ExpenseImport.today() : suggestion.date;
-                Expense expense = importedExpense(suggestion, title, expenseDate, stored);
+                Expense expense = importedExpense(suggestion, title, suggestion.date, stored);
                 String result = stored;
                 runOnUiThread(() -> {
                     if (destroyed) {
                         BillingFiles.delete(this, result);
                         return;
                     }
-                    ExpenseEditor.show(this, expense, true, new ExpenseEditor.Callback() {
+                    ExpenseEditor.showImported(this, expense, suggestion, new ExpenseEditor.Callback() {
                         @Override public void saved(Expense saved) { reload(); }
                         @Override public void discarded() { BillingFiles.delete(ExpensesActivity.this, result); }
                     });
@@ -276,47 +288,98 @@ public final class ExpensesActivity extends BillingActivity {
     }
 
     private void importMultiple(List<Uri> uris) {
-        if (uris.isEmpty()) return;
+        if (uris.isEmpty() || activeImport != null || !pendingImports.isEmpty()) return;
+        importAdded = 0;
+        importDetected = 0;
+        importFailed = 0;
+        importSkipped = 0;
         executor.execute(() -> {
-            int added = 0;
-            int detected = 0;
-            int failed = 0;
             for (Uri uri : uris) {
                 String stored = null;
-                boolean inserted = false;
                 try {
                     if (!ExpenseImport.supported(this, uri)) throw new IOException("Unsupported file");
                     stored = ExpenseImport.copy(this, uri);
                     ExpenseSuggestion suggestion = analyze(stored);
-                    if (suggestion.amount != null) detected++;
                     String title = suggestion.supplier.isEmpty()
                             ? ExpenseImport.baseName(this, uri) : suggestion.supplier;
-                    String expenseDate = suggestion.date.isEmpty() ? ExpenseImport.today() : suggestion.date;
-                    Expense expense = importedExpense(suggestion, title, expenseDate, stored);
-                    store.insert(expense);
-                    inserted = true;
-                    added++;
+                    Expense expense = importedExpense(suggestion, title, suggestion.date, stored);
+                    pendingImports.add(new PendingImport(stored, suggestion, expense));
                 } catch (IOException | RuntimeException error) {
-                    failed++;
-                } finally {
-                    if (stored != null && !inserted) BillingFiles.delete(this, stored);
+                    if (stored != null) BillingFiles.delete(this, stored);
+                    importFailed++;
                 }
             }
-            int addedResult = added;
-            int detectedResult = detected;
-            int failedResult = failed;
-            runOnUiThread(() -> {
-                if (destroyed) return;
-                reload();
-                String message = String.format(t(this, "added"), addedResult, detectedResult);
-                if (failedResult > 0) message += " " + String.format(t(this, "imports_failed"), failedResult);
-                Toast.makeText(this, message, Toast.LENGTH_LONG).show();
-            });
+            runOnUiThread(this::reviewNextImport);
         });
     }
 
+    private void reviewNextImport() {
+        if (destroyed) {
+            cleanupPendingImports();
+            return;
+        }
+        if (activeImport != null) return;
+        if (pendingImports.isEmpty()) {
+            showImportSummary();
+            return;
+        }
+        activeImport = pendingImports.remove(0);
+        PendingImport current = activeImport;
+        ExpenseEditor.showImported(this, current.expense, current.suggestion,
+                new ExpenseEditor.Callback() {
+                    @Override public void saved(Expense saved) {
+                        current.saved = true;
+                        importAdded++;
+                        if (saved.amount != null) importDetected++;
+                        activeImport = null;
+                        reviewNextImport();
+                    }
+
+                    @Override public void discarded() {
+                        BillingFiles.delete(ExpensesActivity.this, current.stored);
+                        activeImport = null;
+                        importSkipped++;
+                        reviewNextImport();
+                    }
+                });
+    }
+
+    private void showImportSummary() {
+        if (destroyed) {
+            cleanupPendingImports();
+            return;
+        }
+        reload();
+        String message = String.format(t(this, "added"), importAdded, importDetected);
+        if (importSkipped > 0) message += " " + String.format(t(this, "skipped"), importSkipped);
+        if (importFailed > 0) message += " " + String.format(t(this, "imports_failed"), importFailed);
+        Toast.makeText(this, message, Toast.LENGTH_LONG).show();
+    }
+
+    private void cleanupPendingImports() {
+        if (activeImport != null && !activeImport.saved) {
+            BillingFiles.delete(this, activeImport.stored);
+        }
+        activeImport = null;
+        for (PendingImport pending : pendingImports) BillingFiles.delete(this, pending.stored);
+        pendingImports.clear();
+    }
+
+    private static final class PendingImport {
+        final String stored;
+        final ExpenseSuggestion suggestion;
+        final Expense expense;
+        boolean saved;
+
+        PendingImport(String stored, ExpenseSuggestion suggestion, Expense expense) {
+            this.stored = stored;
+            this.suggestion = suggestion;
+            this.expense = expense;
+        }
+    }
+
     static Expense importedExpense(ExpenseSuggestion suggestion, String title, String date, String imagePath) {
-        return new Expense(title, date, suggestion.amount, 0, suggestion.category, imagePath);
+        return new Expense(title, date, suggestion.amount, suggestion.currency, 0, suggestion.category, imagePath);
     }
 
     private ExpenseSuggestion analyze(String stored) {
@@ -372,6 +435,7 @@ public final class ExpensesActivity extends BillingActivity {
     @Override protected void onDestroy() {
         destroyed = true;
         if (isFinishing() && pendingCamera != null) ExpenseImport.delete(this, pendingCamera);
+        cleanupPendingImports();
         executor.shutdownNow();
         super.onDestroy();
     }

@@ -116,6 +116,8 @@ public final class PdfContinuousViewInstrumentedTest extends Instrumentation {
             eu.neincoin.app.billing.expense.ExpenseModuleInstrumentedTest.runAll(getTargetContext());
             stage( "ExpenseOcrInstrumentedTest");
             eu.neincoin.app.billing.expense.ExpenseOcrInstrumentedTest.runAll(getTargetContext());
+            stage( "ExpenseImportReviewInstrumentedTest");
+            eu.neincoin.app.billing.expense.ExpenseImportReviewInstrumentedTest.runAll(this);
             stage( "BillingBackupInstrumentedTest");
             eu.neincoin.app.billing.backup.BillingBackupInstrumentedTest.runAll(getTargetContext());
             stage( "WalletSettingsBackupInstrumentedTest");

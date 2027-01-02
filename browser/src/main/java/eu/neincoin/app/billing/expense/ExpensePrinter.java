@@ -142,7 +142,7 @@ final class ExpensePrinter {
 
     private static String caption(Expense expense) {
         String value = expense.title + " • " + expense.date;
-        if (expense.amount != null) value += " • " + ExpenseMath.money(expense.amount);
+        if (expense.amount != null) value += " • " + ExpenseMath.money(expense.amount, expense.currency);
         return value;
     }
 

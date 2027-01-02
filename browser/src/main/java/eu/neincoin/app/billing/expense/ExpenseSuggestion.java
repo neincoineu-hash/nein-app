@@ -5,4 +5,5 @@ public final class ExpenseSuggestion {
     public String date = "";
     public String category = "";
     public Double amount;
+    public String currency = "EUR";
 }

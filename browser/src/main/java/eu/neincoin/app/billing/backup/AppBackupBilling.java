@@ -28,7 +28,7 @@ import eu.neincoin.app.billing.data.BillingFiles;
 
 public final class AppBackupBilling {
     private static final String DATABASE_NAME = "faktury.db";
-    private static final int DATABASE_VERSION = 17;
+    private static final int DATABASE_VERSION = 18;
     private static final long MAX_DATABASE_BYTES = 256L * 1024L * 1024L;
     private static final Map<String, String[]> SCHEMA = schema();
 
@@ -284,7 +284,7 @@ public final class AppBackupBilling {
                 "project", "description", "place", "dateFrom", "dateTo", "amount", "currency", "vatRate", "vatCategory", "pdfPath",
                 "cryptoRecipient", "cryptoAsset", "cryptoAmount", "cryptoRate", "cryptoRateCurrency",
                 "cryptoRateSource", "cryptoRateAt", "paymentReference", "paid", "paymentSignature", "paidAt"});
-        schema.put("expenses", new String[]{"id", "title", "date", "amount", "excluded", "category", "imagePath"});
+        schema.put("expenses", new String[]{"id", "title", "date", "amount", "currency", "excluded", "category", "imagePath"});
         schema.put("insurance", new String[]{"id", "type", "year", "month", "amount"});
         schema.put("settings", new String[]{"key", "value"});
         schema.put("custom_items", new String[]{"id", "name", "amount"});

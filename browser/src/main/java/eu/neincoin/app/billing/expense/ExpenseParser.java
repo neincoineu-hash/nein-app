@@ -59,7 +59,7 @@ public final class ExpenseParser {
             "\\b(?:objednavka\\s+c(?:elkom|olkom)|order\\s+total)\\b", TEXT_FLAGS);
     private static final Pattern TEMU_WORD = Pattern.compile("(?<![\\p{L}])temu(?![\\p{L}])", TEXT_FLAGS);
 
-    private static final String CURRENCY = "(?:EUR|CZK|USD|GBP|PLN|CHF|Kč|Kc|zł|€|\\$|£)";
+    private static final String CURRENCY = currencyPattern();
     private static final Pattern NUMBER = Pattern.compile(
             "(?<![\\p{L}\\d.,])(?:" + CURRENCY + "\\s*)?"
                     + "((?:\\d{1,3}(?:[ \\u00a0\\u202f']\\d{3})+|\\d{1,3}(?:,\\d{3})+|"
@@ -101,6 +101,19 @@ public final class ExpenseParser {
             "^\\s*[)\\],:;-]?\\s*(?:items?|ks|kusy|kus|pcs?|products?|produkte|stück|stuck)\\b",
             TEXT_FLAGS);
 
+    private static String currencyPattern() {
+        StringBuilder result = new StringBuilder("(?:");
+        for (String code : eu.neincoin.app.FiatCurrencies.values()) {
+            if (result.length() > 3) result.append('|');
+            result.append(Pattern.quote(code));
+        }
+        for (String code : eu.neincoin.app.FiatCurrencies.values()) {
+            String symbol = eu.neincoin.app.FiatCurrencies.symbol(code);
+            if (!code.equals(symbol)) result.append('|').append(Pattern.quote(symbol));
+        }
+        return result.append(')').toString();
+    }
+
     private ExpenseParser() {}
 
     public static ExpenseSuggestion parse(String text) {
@@ -115,7 +128,11 @@ public final class ExpenseParser {
         }
         suggestion.supplier = findSupplier(lines, normalized);
         suggestion.date = findDate(normalized);
-        suggestion.amount = findAmount(lines, normalized);
+        AmountValue amount = findAmount(lines, normalized);
+        if (amount != null) {
+            suggestion.amount = amount.value;
+            suggestion.currency = amount.currency;
+        }
         suggestion.category = findCategory(normalize(text));
         return suggestion;
     }
@@ -281,8 +298,8 @@ public final class ExpenseParser {
         }
     }
 
-    private static Double findAmount(String[] lines, String[] normalized) {
-        Double temuTotal = temuOrderTotal(lines, normalized);
+    private static AmountValue findAmount(String[] lines, String[] normalized) {
+        AmountValue temuTotal = temuOrderTotal(lines, normalized);
         if (temuTotal != null) return temuTotal;
         for (Pattern label : TOTAL_LABELS) {
             for (int i = 0; i < lines.length; i++) {
@@ -291,7 +308,9 @@ public final class ExpenseParser {
                         && !normalized[i].matches(".*\\bs\\s+dph\\b.*")
                         && !normalized[i].matches(".*\\bvratane\\b.*"))
                         || !label.matcher(normalized[i]).find()) continue;
-                Double sameLine = rightmostAmount(lines[i], false);
+                Matcher totalLabel = label.matcher(normalized[i]);
+                if (!totalLabel.find()) continue;
+                AmountValue sameLine = rightmostAmount(lines[i].substring(totalLabel.start()), false);
                 if (sameLine != null) return sameLine;
                 for (int distance = 1; distance <= 2 && i + distance < lines.length; distance++) {
                     String followingLine = normalized[i + distance];
@@ -300,7 +319,7 @@ public final class ExpenseParser {
                             && followingLine.matches("^\\s*(?:dph|vat|ust|mwst)\\b.*"));
                     if (IBAN.matcher(followingLine).find()
                             || (!taxInclusive && WEAK_FINANCIAL_LINE.matcher(followingLine).find())) continue;
-                    Double following = rightmostAmount(lines[i + distance], true);
+                    AmountValue following = rightmostAmount(lines[i + distance], true);
                     if (following != null) return following;
                 }
             }
@@ -308,11 +327,12 @@ public final class ExpenseParser {
         return null;
     }
 
-    private static Double temuOrderTotal(String[] lines, String[] normalized) {
+    private static AmountValue temuOrderTotal(String[] lines, String[] normalized) {
         if (!TEMU_WORD.matcher(String.join("\n", normalized)).find()) return null;
         for (int lineIndex = 0; lineIndex < lines.length; lineIndex++) {
             if (!TEMU_ORDER_LABEL.matcher(normalized[lineIndex]).find()) continue;
             java.util.Map<Double, Integer> frequencies = new java.util.LinkedHashMap<>();
+            java.util.Map<Double, String> currencies = new java.util.LinkedHashMap<>();
             int to = Math.min(lines.length, lineIndex + 36);
             for (int index = lineIndex + 1; index < to; index++) {
                 String line = lines[index];
@@ -324,6 +344,7 @@ public final class ExpenseParser {
                     Double value = number(matcher.group(1));
                     if (value != null && value > 0) {
                         frequencies.put(value, frequencies.getOrDefault(value, 0) + 1);
+                        currencies.putIfAbsent(value, currency(matcher.group()));
                     }
                 }
             }
@@ -337,23 +358,45 @@ public final class ExpenseParser {
                     tied = false;
                 } else if (entry.getValue() == count) tied = true;
             }
-            if (best != null && count >= 2 && !tied) return best;
+            if (best != null && count >= 2 && !tied) return new AmountValue(best, currencies.get(best));
         }
         return null;
     }
 
-    private static Double rightmostAmount(String line, boolean followingLine) {
+    private static AmountValue rightmostAmount(String line, boolean followingLine) {
         Matcher matcher = NUMBER.matcher(line);
-        Double result = null;
+        AmountValue result = null;
         while (matcher.find()) {
             String number = matcher.group(1);
-            boolean currency = matcher.group().matches(".*[\\p{L}€$£].*");
-            if (!currency && QUANTITY_AFTER.matcher(line.substring(matcher.end(1))).find()) continue;
-            if (followingLine && !currency && number.matches("\\d+")) continue;
+            boolean hasCurrency = matcher.group().matches(".*[\\p{L}€$£].*");
+            if (!hasCurrency && QUANTITY_AFTER.matcher(line.substring(matcher.end(1))).find()) continue;
+            if (followingLine && !hasCurrency && number.matches("\\d+")) continue;
             Double value = number(number);
-            if (value != null) result = value;
+            if (value != null) result = new AmountValue(value, currency(matcher.group()));
         }
         return result;
+    }
+
+    private static String currency(String text) {
+        String upper = text.toUpperCase(Locale.ROOT);
+        for (String code : eu.neincoin.app.FiatCurrencies.values()) {
+            if (upper.contains(code)) return code;
+        }
+        for (String code : eu.neincoin.app.FiatCurrencies.values()) {
+            String symbol = eu.neincoin.app.FiatCurrencies.symbol(code);
+            if (!code.equals(symbol) && upper.contains(symbol.toUpperCase(Locale.ROOT))) return code;
+        }
+        return "EUR";
+    }
+
+    private static final class AmountValue {
+        final double value;
+        final String currency;
+
+        AmountValue(double value, String currency) {
+            this.value = value;
+            this.currency = currency;
+        }
     }
 
     private static Double number(String value) {

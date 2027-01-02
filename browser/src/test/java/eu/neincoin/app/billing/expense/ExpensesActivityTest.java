@@ -31,6 +31,13 @@ public final class ExpensesActivityTest {
         assertEquals("custom-user-category", expense.category);
     }
 
+    @Test public void importKeepsDetectedCurrency() {
+        ExpenseSuggestion suggestion = ExpenseParser.parse("ACME Ltd\nTotal\n20.00 USD");
+        Expense expense = ExpensesActivity.importedExpense(
+                suggestion, "ACME Ltd", "2026-12-01", "receipt.pdf");
+        assertEquals("USD", expense.currency);
+    }
+
     @Test public void categoryFilterDistinguishesAllFromOtherAndKnownCategories() {
         assertNull(ExpensesActivity.filteredCategory(0));
         assertEquals("", ExpensesActivity.filteredCategory(1));

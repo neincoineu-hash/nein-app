@@ -68,10 +68,10 @@ public final class ExpenseDetailActivity extends BillingActivity {
         content.removeAllViews();
         content.addView(muted(expense.date));
         content.addView(text(expense.amount == null ? t(this, "amount_manual") :
-                String.format(t(this, "gross"), ExpenseMath.money(expense.amount)), 17));
+                String.format(t(this, "gross"), ExpenseMath.money(expense.amount, expense.currency)), 17));
         if (expense.excluded != 0) content.addView(text(String.format(t(this, "excluded_short"),
-                ExpenseMath.money(expense.excluded)), 16));
-        TextView net = text(String.format(t(this, "net"), ExpenseMath.money(expense.net())), 20);
+                ExpenseMath.money(expense.excluded, expense.currency)), 16));
+        TextView net = text(String.format(t(this, "net"), ExpenseMath.money(expense.net(), expense.currency)), 20);
         net.setTypeface(android.graphics.Typeface.DEFAULT, android.graphics.Typeface.BOLD);
         content.addView(net);
 

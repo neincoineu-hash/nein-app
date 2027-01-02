@@ -45,7 +45,8 @@ public final class ExpenseModuleInstrumentedTest extends Instrumentation {
         SQLiteDatabase db = SQLiteDatabase.create(null);
         try {
             db.execSQL("CREATE TABLE expenses(id INTEGER PRIMARY KEY AUTOINCREMENT," +
-                    "title TEXT,date TEXT,amount REAL,excluded REAL DEFAULT 0,category TEXT DEFAULT '',imagePath TEXT)");
+                    "title TEXT,date TEXT,amount REAL,currency TEXT DEFAULT 'EUR'," +
+                    "excluded REAL DEFAULT 0,category TEXT DEFAULT '',imagePath TEXT)");
             ExpenseStore store = new ExpenseStore(db);
             store.insert(new Expense("Other old", "2024-02-01", 100.0, 20.0, "", "old.jpg"));
             store.insert(new Expense("Phone", "2024-03-01", 50.0, 0, "telefon", "phone.pdf"));
@@ -62,6 +63,13 @@ public final class ExpenseModuleInstrumentedTest extends Instrumentation {
             check(store.list("telefon", null).size() == 1, "Category list");
             close(ExpenseMath.parse("1 234,56"), 1234.56, "Decimal comma input");
             close(ExpenseMath.parse("1,234.56"), 1234.56, "Grouped decimal input");
+            long usdId = store.insert(new Expense("USD receipt", "2025-03-01", 20.0,
+                    "USD", 0, "", "usd.pdf"));
+            check("USD".equals(store.find(usdId).currency), "Expense currency was not persisted");
+            close(store.netTotal(null, null), 275.0, "EUR total includes another currency");
+            java.util.Map<String, Double> totals = store.netTotals(null, null);
+            close(totals.get("EUR"), 275.0, "Grouped EUR total");
+            close(totals.get("USD"), 20.0, "Grouped USD total");
         } finally {
             db.close();
         }

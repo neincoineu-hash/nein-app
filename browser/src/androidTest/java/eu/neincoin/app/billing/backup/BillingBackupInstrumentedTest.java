@@ -173,7 +173,7 @@ public final class BillingBackupInstrumentedTest extends Instrumentation {
         check(result.remappedPaths == 0 && result.missingReferences == 0,
                 "Flutter v11 relative attachment path changed");
         SQLiteDatabase db = BillingDb.get(context).db();
-        check(userVersion(db) == 17, "Flutter v11 database was not upgraded to version 17");
+        check(userVersion(db) == 18, "Flutter v11 database was not upgraded to version 18");
         check(count(db, "invoices") == 1 && count(db, "employers") == 1,
                 "Flutter v11 restore dropped invoice or employer rows");
         check("Flutter employer".equals(value(db, "employers", "name", "name", "Flutter employer"))

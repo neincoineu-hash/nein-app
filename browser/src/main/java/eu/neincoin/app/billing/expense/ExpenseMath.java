@@ -27,6 +27,12 @@ final class ExpenseMath {
     }
 
     static String money(double value) {
-        return String.format(Locale.getDefault(), "%.2f €", value);
+        return money(value, "EUR");
+    }
+
+    static String money(double value, String currency) {
+        String code = eu.neincoin.app.FiatCurrencies.isSupported(currency) ? currency : "EUR";
+        return String.format(Locale.getDefault(), "%.2f %s", value,
+                "EUR".equals(code) ? "€" : code);
     }
 }

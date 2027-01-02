@@ -230,10 +230,74 @@ public final class ExpenseParserTest {
         assertAmount(475.26, invoiceLabel);
     }
 
+    @Test public void realO2LayoutIgnoresVatRateBeforePayableLabel() {
+        ExpenseSuggestion result = ExpenseParser.parse("O2 Slovakia, s.r.o.\n"
+                + "Dátum dodania: 7.12.2026\n"
+                + "dáta) 23,00 % 0,0000 € Celková suma na úhradu:\n"
+                + "Služby tretích strán\n"
+                + "Splátka za zariadenia 23,00 % 0,0000 € Dátum splatnosti 21.12.2026 68,15 €\n"
+                + "Celková suma faktúry Slovenská sporiteľňa, a.s.\n68,15 € (GIBASKBX)");
+        assertEquals("O2 Slovakia, s.r.o.", result.supplier);
+        assertEquals("2026-12-07", result.date);
+        assertAmount(68.15, result);
+        assertEquals("EUR", result.currency);
+    }
+
     @Test public void normalizesOcrZeroInO2Supplier() {
         ExpenseSuggestion result = ExpenseParser.parse("02 Slovakia, s.r.o.\nCelková suma 475,26 EUR");
         assertEquals("O2 Slovakia, s.r.o.", result.supplier);
         assertAmount(475.26, result);
+    }
+
+    @Test public void doesNotUseIbanPhoneOrInvoiceNumberAsTotal() {
+        ExpenseSuggestion result = ExpenseParser.parse("ACME s.r.o.\n"
+                + "IBAN: SK12 3456 7890 1234 5678 9012\n"
+                + "Faktúra č. 123456\nTel: +421 900 123 456\n"
+                + "Celková suma 475,26 EUR");
+        assertEquals("ACME s.r.o.", result.supplier);
+        assertAmount(475.26, result);
+    }
+
+    @Test public void leavesDocumentWithoutTotalLabelForManualAmountEntry() {
+        ExpenseSuggestion result = ExpenseParser.parse("ACME s.r.o.\n"
+                + "IBAN: SK12 3456 7890 1234 5678 9012\nFaktúra č. 123456");
+        assertNull(result.amount);
+    }
+
+    @Test public void parsesEverySupportedCurrencyOnFollowingLines() {
+        for (String currency : eu.neincoin.app.FiatCurrencies.values()) {
+            ExpenseSuggestion decimal = ExpenseParser.parse("O2 s.r.o.\nTotal\n20.50 " + currency);
+            assertAmount(20.50, decimal);
+            assertEquals(currency, decimal.currency);
+            ExpenseSuggestion integer = ExpenseParser.parse("O2 s.r.o.\nTotal\n20 " + currency);
+            assertAmount(20.0, integer);
+            assertEquals(currency, integer.currency);
+        }
+    }
+
+    @Test public void parsesEuropeanUsAndGroupedNumberFormats() {
+        assertAmount(1234.56, ExpenseParser.parse("Celková suma 1.234,56 EUR"));
+        ExpenseSuggestion dollars = ExpenseParser.parse("Total $1,234.56");
+        assertAmount(1234.56, dollars);
+        assertEquals("USD", dollars.currency);
+        assertAmount(1234.56, ExpenseParser.parse("Celková suma 1 234,56 EUR"));
+        assertAmount(1234.56, ExpenseParser.parse("Total 1,234.56 USD"));
+    }
+
+    @Test public void keepsCurrencyOfTheSelectedRightmostTotal() {
+        ExpenseSuggestion result = ExpenseParser.parse(
+                "ARDON s.r.o.\nCelkovo 1 504,00 CZK 60,32 EUR");
+        assertAmount(60.32, result);
+        assertEquals("EUR", result.currency);
+    }
+
+    @Test public void parsesEnglishDateAndAmountOnSeparateLines() {
+        ExpenseSuggestion result = ExpenseParser.parse("ACME Ltd\n"
+                + "Invoice date: 2026-12-01\nAmount due\n475.26 USD");
+        assertEquals("ACME Ltd", result.supplier);
+        assertEquals("2026-12-01", result.date);
+        assertAmount(475.26, result);
+        assertEquals("USD", result.currency);
     }
 
     private static void assertDefaults(ExpenseSuggestion result) {

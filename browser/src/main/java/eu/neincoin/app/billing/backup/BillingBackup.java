@@ -42,7 +42,7 @@ import java.util.zip.ZipOutputStream;
 
 public final class BillingBackup {
     private static final String DATABASE_NAME = "faktury.db";
-    private static final int DATABASE_VERSION = 17;
+    private static final int DATABASE_VERSION = 18;
     private static final String BACKUP_PREFERENCES = "nein-billing-backup";
     private static final String LAST_SUCCESSFUL_BACKUP = "last-successful-backup-at";
     private static final long MAX_ARCHIVE_BYTES = 512L * 1024L * 1024L;
@@ -763,7 +763,7 @@ public final class BillingBackup {
                 "project", "description", "place", "dateFrom", "dateTo", "amount", "currency", "vatRate", "vatCategory", "pdfPath",
                 "cryptoRecipient", "cryptoAsset", "cryptoAmount", "cryptoRate", "cryptoRateCurrency",
                 "cryptoRateSource", "cryptoRateAt", "paymentReference", "paid", "paymentSignature", "paidAt"});
-        schema.put("expenses", new String[]{"id", "title", "date", "amount", "excluded", "category", "imagePath"});
+        schema.put("expenses", new String[]{"id", "title", "date", "amount", "currency", "excluded", "category", "imagePath"});
         schema.put("insurance", new String[]{"id", "type", "year", "month", "amount"});
         schema.put("settings", new String[]{"key", "value"});
         schema.put("custom_items", new String[]{"id", "name", "amount"});
